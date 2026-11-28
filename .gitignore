@@ -117,3 +117,9 @@ docs/specs/spec-design-page-rel-templates-v2/home/AUDIENCE-AND-POSITIONING.md
 docs/specs/spec-design-page-rel-templates-v2/brand-profile/AUDIENCE-AND-POSITIONING.md
 docs/specs/spec-design-page-rel-templates/AUDIENCE-AND-POSITIONING.md
 docs/specs/spec-as2-style-home-redesign/AUDIENCE-AND-POSITIONING.md
+
+# Obsidian vault state — this checkout is opened as a vault, so the app writes its
+# own configuration beside the docs. Local-only by decision (2026-11-28): the repo is
+# public and `plugins/` alone is 52 MB. Nothing here is documentation.
+docs/.obsidian/
+docs/.vault-operator/
