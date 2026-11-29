@@ -290,6 +290,11 @@
           "question": "Which files are the operator tooling, what may they read, and how is the arrow enforced?"
         },
         {
+          "path": "specs/plan-spec-build-review.md",
+          "title": "Plan / Spec / Build / Review (binding spec)",
+          "question": "What phase is a register row in, who may move it, what fact moves it, and where is that fact stored?"
+        },
+        {
           "path": "specs/spec-register-coverage.md",
           "title": "The spec register's GitHub join",
           "question": "Which agreement rows does a GitHub issue name, which rows have none, and would a backfill buy anything?"

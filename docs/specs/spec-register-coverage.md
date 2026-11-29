@@ -2,7 +2,7 @@
 
 <!-- docs-nav:begin -->
 
-[Docs hub](../README.md) › **Specs & design briefs** › The spec register's GitHub join · prev [Operator seam](operator-seam.md) · next [ADR](pay-to-complete/ADR.md)
+[Docs hub](../README.md) › **Specs & design briefs** › The spec register's GitHub join · prev [Plan / Spec / Build / Review (binding spec)](plan-spec-build-review.md) · next [ADR](pay-to-complete/ADR.md)
 
 <!-- docs-nav:end -->
 
@@ -221,6 +221,6 @@ pnpm docs:nav                                    # the hub row and the nav block
 
 <!-- docs-nav:begin -->
 
-[Docs hub](../README.md) › **Specs & design briefs** › The spec register's GitHub join · prev [Operator seam](operator-seam.md) · next [ADR](pay-to-complete/ADR.md)
+[Docs hub](../README.md) › **Specs & design briefs** › The spec register's GitHub join · prev [Plan / Spec / Build / Review (binding spec)](plan-spec-build-review.md) · next [ADR](pay-to-complete/ADR.md)
 
 <!-- docs-nav:end -->
