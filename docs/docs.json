@@ -290,6 +290,16 @@
           "question": "Which files are the operator tooling, what may they read, and how is the arrow enforced?"
         },
         {
+          "path": "specs/operator-separation-adr.md",
+          "title": "ADR — operator surface separation",
+          "question": "Why is the operator tooling a capability with a seam in front of it, and what did the gate cost?"
+        },
+        {
+          "path": "specs/operator-surfaces.md",
+          "title": "Operator surfaces",
+          "question": "Which page is operator tooling, what address does it serve, and what gate closes it?"
+        },
+        {
           "path": "specs/spec-register-coverage.md",
           "title": "The spec register's GitHub join",
           "question": "Which agreement rows does a GitHub issue name, which rows have none, and would a backfill buy anything?"
