@@ -2,7 +2,7 @@
 
 <!-- docs-nav:begin -->
 
-[Docs hub](../README.md) › **Specs & design briefs** › Operator surfaces · prev [ADR — operator surface separation](operator-separation-adr.md) · next [The spec register's GitHub join](spec-register-coverage.md)
+[Docs hub](../README.md) › **Specs & design briefs** › Operator surfaces · prev [ADR — operator surface separation](operator-separation-adr.md) · next [Plan / Spec / Build / Review (binding spec)](plan-spec-build-review.md)
 
 <!-- docs-nav:end -->
 
@@ -194,6 +194,6 @@ missing row is a red gate rather than a stale table.
 
 <!-- docs-nav:begin -->
 
-[Docs hub](../README.md) › **Specs & design briefs** › Operator surfaces · prev [ADR — operator surface separation](operator-separation-adr.md) · next [The spec register's GitHub join](spec-register-coverage.md)
+[Docs hub](../README.md) › **Specs & design briefs** › Operator surfaces · prev [ADR — operator surface separation](operator-separation-adr.md) · next [Plan / Spec / Build / Review (binding spec)](plan-spec-build-review.md)
 
 <!-- docs-nav:end -->
