@@ -2,15 +2,16 @@
 
 <!-- docs-nav:begin -->
 
-[Docs hub](../README.md) › **Specs & design briefs** › Operator seam · prev [Maintenance fields](maintenance-fields.md) · next [Plan / Spec / Build / Review (binding spec)](plan-spec-build-review.md)
+[Docs hub](../README.md) › **Specs & design briefs** › Operator seam · prev [Maintenance fields](maintenance-fields.md) · next [ADR — operator surface separation](operator-separation-adr.md)
 
 <!-- docs-nav:end -->
 
 **Status: implemented and enforced.** This document is the spec for the operator surface's dependency
 rules. The decision record is the ADR
-[`operator-separation-adr.md`](https://github.com/riolabs-ai/alignsynch/blob/wt/t_ac06abb3/docs/specs/operator-separation-adr.md)
-(branch `wt/t_ac06abb3` @ `7bf5a4521`); this page states the shape that landed and where each rule
-lives, so a reader who is adding a console screen does not have to reconstruct it from the test.
+[`operator-separation-adr.md`](operator-separation-adr.md); the row-by-row reading of every page,
+its address and its gate is [`operator-surfaces.md`](operator-surfaces.md). This page states the
+shape that landed and where each rule lives, so a reader who is adding a console screen does not have
+to reconstruct it from the test.
 
 The rules are checked, not reviewed: `tests/operator-seam.test.ts` walks the shipped tree through
 `scripts/operator-graph.ts` and fails on a new coupling. A screen that disagrees with this document
@@ -20,13 +21,13 @@ is a defect in the screen — or a failed attempt at one, which is what the chec
 
 `lib/operator/routes.ts` is the machine-readable home. Three constants, no imports, no reads.
 
-| Constant                     | Holds              | Why                                                                                                                  |
-| ---------------------------- | ------------------ | -------------------------------------------------------------------------------------------------------------------- |
-| `OPERATOR_ROUTES`            | 23 rows            | One row per address and page module. Two parallel lists drift; a row cannot.                                         |
-| `OPERATOR_ACTION_FILES`      | 7 write modules    | A page gate closes an address, not an action id — a POST to a server action never renders the guarded page module.   |
-| `OPERATOR_EXCLUDED_PATTERNS` | 3 surfaces by name | `/admin/docs/[...slug]` (the documentation pages), `/admin/templates*` (assessment authoring) and `/admin/console*`. |
+| Constant                     | Holds               | Why                                                                                                                                                                                      |
+| ---------------------------- | ------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `OPERATOR_ROUTES`            | 24 rows             | One row per address and page module. Two parallel lists drift; a row cannot.                                                                                                             |
+| `OPERATOR_ACTION_FILES`      | 8 write modules     | A page gate closes an address, not an action id — a POST to a server action never renders the guarded page module.                                                                       |
+| `OPERATOR_EXCLUDED_PATTERNS` | 8 addresses by name | `/admin/docs/[...slug]` (the documentation pages), `/admin/templates*` (assessment authoring), `/admin/console*` (the console's own registry) and `/admin/spec/ui-v2` (a redirect door). |
 
-The 23 page modules are every page under `app/(mainlayout)/admin/` except those three, and
+The 24 page modules are every page under `app/(mainlayout)/admin/` except those eight, and
 `tests/operator-seam.test.ts` asserts exactly that: a new admin page is either named in the surface
 or named in an exclusion, never silently ungated.
 
@@ -108,6 +109,6 @@ fail by name — which is the point: the seam is a test, not a convention.
 
 <!-- docs-nav:begin -->
 
-[Docs hub](../README.md) › **Specs & design briefs** › Operator seam · prev [Maintenance fields](maintenance-fields.md) · next [Plan / Spec / Build / Review (binding spec)](plan-spec-build-review.md)
+[Docs hub](../README.md) › **Specs & design briefs** › Operator seam · prev [Maintenance fields](maintenance-fields.md) · next [ADR — operator surface separation](operator-separation-adr.md)
 
 <!-- docs-nav:end -->

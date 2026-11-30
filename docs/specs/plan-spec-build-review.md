@@ -2,7 +2,7 @@
 
 <!-- docs-nav:begin -->
 
-[Docs hub](../README.md) › **Specs & design briefs** › Plan / Spec / Build / Review (binding spec) · prev [Operator seam](operator-seam.md) · next [The spec register's GitHub join](spec-register-coverage.md)
+[Docs hub](../README.md) › **Specs & design briefs** › Plan / Spec / Build / Review (binding spec) · prev [Operator surfaces](operator-surfaces.md) · next [The spec register's GitHub join](spec-register-coverage.md)
 
 <!-- docs-nav:end -->
 
@@ -353,6 +353,6 @@ AC-5 and AC-6 are the only criteria that need a token; both name it (`GH_TOKEN`)
 
 <!-- docs-nav:begin -->
 
-[Docs hub](../README.md) › **Specs & design briefs** › Plan / Spec / Build / Review (binding spec) · prev [Operator seam](operator-seam.md) · next [The spec register's GitHub join](spec-register-coverage.md)
+[Docs hub](../README.md) › **Specs & design briefs** › Plan / Spec / Build / Review (binding spec) · prev [Operator surfaces](operator-surfaces.md) · next [The spec register's GitHub join](spec-register-coverage.md)
 
 <!-- docs-nav:end -->

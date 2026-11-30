@@ -31,7 +31,7 @@ stale.
 
 <!-- docs-hub:begin -->
 
-**214 documents in 9 sections.** Every page carries the same nav block, generated
+**216 documents in 9 sections.** Every page carries the same nav block, generated
 from `docs/docs.json` by `scripts/docs-nav.mjs`; `pnpm docs:check` fails by name when a page is
 missing from this hub, a link does not resolve, or a nav block is stale.
 
@@ -41,7 +41,7 @@ missing from this hub, a link does not resolve, or a nav block is stale.
 - [Guides](#guides) — 4 documents
 - [Reference](#reference) — 10 documents
 - [Operations](#operations) — 26 documents
-- [Specs & design briefs](#specs-design-briefs) — 92 documents
+- [Specs & design briefs](#specs-design-briefs) — 94 documents
 - [Records & QA](#records-qa) — 26 documents
 - [Code wiki](#code-wiki) — 15 documents
 - [Diagrams](#diagrams) — 5 documents
@@ -122,6 +122,8 @@ What the product promises, written down before it was built.
 - [`specs/flow-stages.md`](specs/flow-stages.md) — **The five flow stages (binding spec)** — What are the stages, which fields does stage 1 carry, and where does the flow end?
 - [`specs/maintenance-fields.md`](specs/maintenance-fields.md) — **Maintenance fields** — Which fields does the relationship-maintenance form carry?
 - [`specs/operator-seam.md`](specs/operator-seam.md) — **Operator seam** — Which files are the operator tooling, what may they read, and how is the arrow enforced?
+- [`specs/operator-separation-adr.md`](specs/operator-separation-adr.md) — **ADR — operator surface separation** — Why is the operator tooling a capability with a seam in front of it, and what did the gate cost?
+- [`specs/operator-surfaces.md`](specs/operator-surfaces.md) — **Operator surfaces** — Which page is operator tooling, what address does it serve, and what gate closes it?
 - [`specs/plan-spec-build-review.md`](specs/plan-spec-build-review.md) — **Plan / Spec / Build / Review (binding spec)** — What phase is a register row in, who may move it, what fact moves it, and where is that fact stored?
 - [`specs/spec-register-coverage.md`](specs/spec-register-coverage.md) — **The spec register's GitHub join** — Which agreement rows does a GitHub issue name, which rows have none, and would a backfill buy anything?
 - [`specs/pay-to-complete/ADR.md`](specs/pay-to-complete/ADR.md) — **ADR** — Which choice was made, what alternative did it beat, and what does it cost?
