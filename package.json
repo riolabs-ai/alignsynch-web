@@ -162,7 +162,7 @@
     "react-dom": "^19.3.1",
     "react-hook-form": "^7.56.4",
     "react-markdown": "^10.1.0",
-    "react-resizable-panels": "^3.0.2",
+    "react-resizable-panels": "^4.27.2",
     "recharts": "^3.10.1",
     "remark-gfm": "^4.0.1",
     "remark-github-blockquote-alert": "^2.1.0",
