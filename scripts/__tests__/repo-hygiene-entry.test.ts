@@ -147,7 +147,11 @@ describe("the documented entry point, run as documented", () => {
     // The run has to be the fixture's, not this checkout's — otherwise a green line proves nothing
     // about the tree under test.
     assert.match(output, /^repository:\s+\S/m);
-    assert.ok(output.includes(fixture), `the run read a different tree:\n${output}`);
+    // The report prints the tree with forward slashes on every OS; compare the same spelling.
+    assert.ok(
+      output.includes(fixture.replace(/\\/g, "/")),
+      `the run read a different tree:\n${output}`,
+    );
     assert.match(output, /^mode:\s+dry run$/m);
     for (const section of [
       "worktrees to remove",
