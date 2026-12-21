@@ -9,6 +9,7 @@ import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import { Separator } from "@/components/ui/separator";
+import { FacebookMark, LinkedinMark, TwitterMark } from "@/components/ui/social-mark";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Textarea } from "@/components/ui/textarea";
 import { formatPercentValue } from "@/content/metrics";
@@ -25,12 +26,9 @@ import {
   ChevronLeft,
   Clock,
   Copy,
-  Facebook,
-  Linkedin,
   MessageSquare,
   Share2,
   ThumbsUp,
-  Twitter,
 } from "lucide-react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
@@ -132,13 +130,13 @@ export function NewsArticle({
               <PopoverContent className="w-auto p-2">
                 <div className="flex items-center space-x-2">
                   <Button variant="outline" size="icon" className="h-8 w-8 rounded-full">
-                    <Twitter className="h-4 w-4" />
+                    <TwitterMark className="h-4 w-4" />
                   </Button>
                   <Button variant="outline" size="icon" className="h-8 w-8 rounded-full">
-                    <Facebook className="h-4 w-4" />
+                    <FacebookMark className="h-4 w-4" />
                   </Button>
                   <Button variant="outline" size="icon" className="h-8 w-8 rounded-full">
-                    <Linkedin className="h-4 w-4" />
+                    <LinkedinMark className="h-4 w-4" />
                   </Button>
                   <Button
                     variant="outline"
@@ -204,13 +202,13 @@ export function NewsArticle({
                 <PopoverContent className="w-auto p-2">
                   <div className="flex items-center space-x-2">
                     <Button variant="outline" size="icon" className="h-8 w-8 rounded-full">
-                      <Twitter className="h-4 w-4" />
+                      <TwitterMark className="h-4 w-4" />
                     </Button>
                     <Button variant="outline" size="icon" className="h-8 w-8 rounded-full">
-                      <Facebook className="h-4 w-4" />
+                      <FacebookMark className="h-4 w-4" />
                     </Button>
                     <Button variant="outline" size="icon" className="h-8 w-8 rounded-full">
-                      <Linkedin className="h-4 w-4" />
+                      <LinkedinMark className="h-4 w-4" />
                     </Button>
                     <Button
                       variant="outline"

@@ -158,4 +158,4 @@ counts
   images    16
   buttons   33
   inputs    5
-  classes   505 (sha f57077e2ab1d)
+  classes   506 (sha 300869e85a09)

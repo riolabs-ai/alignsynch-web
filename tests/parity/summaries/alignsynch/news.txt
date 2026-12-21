@@ -47,8 +47,8 @@ links (17 unique, 33 total)
   https://github.com/riolabs-ai/alignsynch/releases/tag/v2.1.0 2
 
 counts
-  elements  550
+  elements  547
   images    2
   buttons   17
   inputs    2
-  classes   250 (sha b9d059ad067d)
+  classes   251 (sha 3bf1b949f54c)

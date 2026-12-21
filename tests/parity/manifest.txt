@@ -7,17 +7,17 @@
 # half of the same render; the full HTML is only ever written to tests/parity/artifacts/.
 #
 # route | brand | sha256
-/ | quizhub | 54cc38b25df2f5ac4314a373921216515b5477a7277e67045943df2655565f9f
+/ | quizhub | b183ee9a05ab32b4d483591edf62d67ffc78c475055a01260e436c8bf98f934d
 / | alignsynch | ef2179de6652582f2fba595b2556b61e87a2bb8ffad01e89ab539d1c7f704b22
 /leaderboard | quizhub | d0dec4651affefdb76e9acd2edf4aa8e98fc05530ae910527a800f408885d9bc
 /leaderboard | alignsynch | 066a46fef64798dad6458eb7f5fd10d14807f019e1affcc25ecd7b79a5194b32
-/news | quizhub | 7b1fd5397095a2a3b7f12e620daddb3d999e1085ec12d215f7da8d50ce662992
-/news | alignsynch | c8f2d37fe862021c4429407bb7844f5f1f2a66f9af1585577f76b7355f62eac1
-/news/[slug] | quizhub | 0dfba1d9c9c061643f6c4a9afa5dce20521cd999ddf9e8c53fc3e9e17f82b87a
-/news/[slug] | alignsynch | 84ff3cfc7efc933c57ff00249239ecb02272a6db019e37da560979cf56ba9740
-/quiz/[id] | quizhub | 2abc7d016e6239f20b7cd8e10ff4e349a1fcaa06d66dee527d86f39ab38d85e6
+/news | quizhub | 2dc09ce9ac146ba7e235a3a0e9c2b366301e98896172c28d36b4eadc44edf2ab
+/news | alignsynch | d0780169c7f4b720a9a1cd5e2f1633766e3a65a369cc72f4ae82d18cdbe23a22
+/news/[slug] | quizhub | 7edb66388738f80e5f19b2a70b8cea2f091ec29ba78bad785c3ca634094b5139
+/news/[slug] | alignsynch | 4ea24c6e46631e70eba6b01f6d989f855aae504c599a38be70990aa146fa6ef0
+/quiz/[id] | quizhub | c7d7d085b7a7f461bd63d7e176dd1dd83296990aa5f619b5ae77c7ab18a1538a
 /quiz/[id] | alignsynch | 5f540b18f7e8b10a95d5a597cdbcad605987e5f78e4d8b67b5d90ce4c78a71ac
-/assessment/avery-rowan | quizhub | a7690ec26238b241f17aeda9877751139f402ae6ab7cda456b9799d2419eab50
-/assessment/avery-rowan | alignsynch | 58bba043525b82440e1d2d9fd06ec6e8d8d80dbe9ca65a32da09338caf05f363
-/profile/[username] | quizhub | b38a445ca06d200c8f41d591d62d80f4e10acaa1505ee1a6020e21f290f5047c
-/profile/[username] | alignsynch | be79b1737a5b0ead25c757f39d738a1ad48b5126a4d848f9704358506c4a8532
+/assessment/avery-rowan | quizhub | d00abb6f181d19d824b62c733097ae58b08508abc85d8214c5c43637c0b3f5ff
+/assessment/avery-rowan | alignsynch | ab50308e7918f69658e40c11157dc5f84a7a182dedaa8d5ad10d01e9f2b6ea70
+/profile/[username] | quizhub | 0578ddab20295c6b5bfc3b3a47316ee43692d054a317594cf9c7110c52658258
+/profile/[username] | alignsynch | f15fb70abf4fec265bd43b97da54d4a2e4e449ddc21bc252eb14fe81b0f8329f
