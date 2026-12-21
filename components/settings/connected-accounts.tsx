@@ -22,9 +22,10 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
+import { FacebookMark, GithubMark, TwitterMark } from "@/components/ui/social-mark";
 import { brand } from "@/data/brand";
 import type { ShellAccount } from "@/lib/auth/shell-account";
-import { Facebook, Github, Loader2, Twitter } from "lucide-react";
+import { Loader2 } from "lucide-react";
 import { useState } from "react";
 import { toast } from "sonner";
 
@@ -136,7 +137,7 @@ export function ConnectedAccounts({ account }: { account: ShellAccount }) {
           <div className="flex items-center justify-between">
             <div className="flex items-center space-x-4">
               <div className="bg-[#1877F2] text-white p-2 rounded-full">
-                <Facebook className="h-5 w-5" />
+                <FacebookMark className="h-5 w-5" />
               </div>
               <div>
                 <p className="font-medium">Facebook</p>
@@ -173,7 +174,7 @@ export function ConnectedAccounts({ account }: { account: ShellAccount }) {
           <div className="flex items-center justify-between">
             <div className="flex items-center space-x-4">
               <div className="bg-[#1DA1F2] text-white p-2 rounded-full">
-                <Twitter className="h-5 w-5" />
+                <TwitterMark className="h-5 w-5" />
               </div>
               <div>
                 <p className="font-medium">Twitter</p>
@@ -210,7 +211,7 @@ export function ConnectedAccounts({ account }: { account: ShellAccount }) {
           <div className="flex items-center justify-between">
             <div className="flex items-center space-x-4">
               <div className="bg-[#333] text-white p-2 rounded-full">
-                <Github className="h-5 w-5" />
+                <GithubMark className="h-5 w-5" />
               </div>
               <div>
                 <p className="font-medium">GitHub</p>

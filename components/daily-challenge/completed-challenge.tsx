@@ -13,6 +13,7 @@ import {
 import { CircularProgress } from "@/components/ui/circular-progress";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
 import { Separator } from "@/components/ui/separator";
+import { FacebookMark, TwitterMark } from "@/components/ui/social-mark";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { toast } from "@/components/ui/use-toast";
 import { formatMetricValue, formatPercentValue } from "@/content/metrics";
@@ -20,7 +21,7 @@ import type { PageCopySection } from "@/content/pages";
 import { metric } from "@/data/metrics";
 import { fillLabel, itemLabel } from "@/lib/page-copy";
 import confetti from "canvas-confetti";
-import { Award, Clock, Facebook, Link, Medal, Share2, Trophy, Twitter } from "lucide-react";
+import { Award, Clock, Link, Medal, Share2, Trophy } from "lucide-react";
 import { useEffect, useState } from "react";
 type dailyQuizData = {
   title: string;
@@ -423,7 +424,7 @@ export function CompletedChallenge({
                   className="flex items-center"
                   onClick={() => handleShare("twitter")}
                 >
-                  <Twitter className="h-4 w-4 mr-2" />
+                  <TwitterMark className="h-4 w-4 mr-2" />
                   {itemLabel(copy, "share-twitter")}
                 </Button>
                 <Button
@@ -432,7 +433,7 @@ export function CompletedChallenge({
                   className="flex items-center"
                   onClick={() => handleShare("facebook")}
                 >
-                  <Facebook className="h-4 w-4 mr-2" />
+                  <FacebookMark className="h-4 w-4 mr-2" />
                   {itemLabel(copy, "share-facebook")}
                 </Button>
                 <Button
