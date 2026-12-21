@@ -845,7 +845,11 @@ function walkSources(root: string, dir = join(process.cwd(), root), files: Sourc
       continue;
     }
     if (!entry.endsWith(".tsx") && !entry.endsWith(".ts")) continue;
-    files.push({ path: full.slice(process.cwd().length + 1), source: readFileSync(full, "utf8") });
+    // Paths are the repo's spelling — forward slashes — on every OS: route rules split on "/".
+    files.push({
+      path: full.slice(process.cwd().length + 1).replace(/\\/g, "/"),
+      source: readFileSync(full, "utf8"),
+    });
   }
   return files;
 }
