@@ -362,7 +362,8 @@ function walk(dir: string, files: string[] = []): string[] {
       continue;
     }
     if (!/\.tsx?$/.test(entry)) continue;
-    files.push(full.slice(process.cwd().length + 1));
+    // Keys are module specifiers the way the resolver spells them: forward slashes on every OS.
+    files.push(full.slice(process.cwd().length + 1).replace(/\\/g, "/"));
   }
   return files;
 }

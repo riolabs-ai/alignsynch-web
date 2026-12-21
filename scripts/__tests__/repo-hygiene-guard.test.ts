@@ -32,6 +32,7 @@ import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "nod
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import { after, describe, it } from "node:test";
+import { pathToFileURL } from "node:url";
 
 const ROOT = process.cwd();
 const ENTRY = resolve(ROOT, "scripts", "repo-hygiene.mjs");
@@ -95,7 +96,14 @@ describe("a direct `node scripts/repo-hygiene.mjs`", () => {
 
     const result = spawnSync(
       process.execPath,
-      ["--import", shim, join(root, "scripts", "repo-hygiene.mjs"), "--dry-run"],
+      // `--import` takes a module specifier: a Windows drive path is read as a `c:` URL scheme,
+      // so hand the loader a file:// URL, which every platform accepts.
+      [
+        "--import",
+        pathToFileURL(shim).href,
+        join(root, "scripts", "repo-hygiene.mjs"),
+        "--dry-run",
+      ],
       { cwd: root, encoding: "utf8" },
     );
     const output = `${result.stdout ?? ""}${result.stderr ?? ""}`;

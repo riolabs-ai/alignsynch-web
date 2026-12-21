@@ -168,7 +168,9 @@ function walk(dir, state) {
   }
   for (const entry of entries) {
     if (entry === "node_modules" || entry.startsWith(".")) continue;
-    const rel = join(dir, entry);
+    // Forward slash on every platform: the allowlist and the ignore set spell paths `a/b.ts`,
+    // and `path.join` on Windows answers `a\b.ts`, which matched neither.
+    const rel = `${dir}/${entry}`;
     let stat;
     try {
       stat = statSync(join(ROOT, rel));
