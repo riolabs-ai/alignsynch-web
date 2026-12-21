@@ -7,7 +7,7 @@
 # half of the same render; the full HTML is only ever written to tests/parity/artifacts/.
 #
 # route | brand | sha256
-/ | quizhub | b183ee9a05ab32b4d483591edf62d67ffc78c475055a01260e436c8bf98f934d
+/ | quizhub | ddf86e9fd3c0e607b7b2017cd423134d5252cce45c76d8e154ee758b134c2db5
 / | alignsynch | ef2179de6652582f2fba595b2556b61e87a2bb8ffad01e89ab539d1c7f704b22
 /leaderboard | quizhub | d0dec4651affefdb76e9acd2edf4aa8e98fc05530ae910527a800f408885d9bc
 /leaderboard | alignsynch | 066a46fef64798dad6458eb7f5fd10d14807f019e1affcc25ecd7b79a5194b32
