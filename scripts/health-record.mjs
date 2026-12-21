@@ -316,6 +316,25 @@ function dbVerifyBlock() {
  * The gate
  * ------------------------------------------------------------------ */
 
+/**
+ * The PATH handed to the clean-env gate. On Windows the gate runs under Git Bash (MSYS), and MSYS
+ * `env` re-reads a Windows `;`-separated PATH as a POSIX list — every `C:` drive letter splits the
+ * entry and the gate finds neither node nor pnpm. Translate the drive entries to `/c/...` form
+ * there; everywhere else the value is passed through untouched.
+ */
+function gatePath(value) {
+  if (process.platform !== "win32") return value;
+  return String(value ?? "")
+    .split(";")
+    .filter((entry) => entry !== "")
+    .map((entry) => {
+      const slashed = entry.replace(/\\/g, "/");
+      const drive = /^([A-Za-z]):\/(.*)$/.exec(slashed);
+      return drive === null ? slashed : `/${drive[1].toLowerCase()}/${drive[2]}`;
+    })
+    .join(":");
+}
+
 function gateBlock() {
   const startedAt = now();
   const started = Date.now();
@@ -335,7 +354,7 @@ function gateBlock() {
   // how much gate to run, not a credential the clean environment is protecting.
   const assignments = [
     `HOME=${process.env.HOME}`,
-    `PATH=${process.env.PATH}`,
+    `PATH=${gatePath(process.env.PATH)}`,
     "CI=1",
     // The gate enforces that the committed record is fresh (#599), and this run *is* the refresh:
     // the file it will write does not exist yet, so a run that enforced freshness here would

@@ -1,0 +1,3185 @@
+{
+ "format": "alignsynch-review",
+ "schema": 2,
+ "scope": "alignsynch/alignsynch-web@2.3.0",
+ "version": "2.3.0",
+ "exported_at": "2026-12-16T06:00:36.499Z",
+ "exported_by": "walt",
+ "gate": {
+  "approved_changes": 0,
+  "open_followups": 0,
+  "bump_allowed": true
+ },
+ "items": {
+  "pub-home": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T01:24:07.548Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxmfz1uu1lzpo",
+     "by": "walt",
+     "at": "2026-12-13T22:55:12.678Z",
+     "kind": "comment",
+     "text": "Home page: Walt's revised home page v01-14 was delivered to GitHub on 12/13/2026 in PR #1469 (riolabs-ai/alignsynch-web, branch WaltJohnsonIII-patch-1, folder prototypes/project-spec/spec-website-v2/01-home).  File: Grok Prototype Reviewed and Changed by Walt v01-14.html.  This screen should be reviewed against v01-14, not v01-1."
+    },
+    {
+     "id": "mxo0qepoa0vy4",
+     "by": "walt",
+     "at": "2026-12-15T01:24:07.548Z",
+     "kind": "change-request",
+     "text": "see change above"
+    }
+   ]
+  },
+  "pub-how-it-works": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T01:24:02.726Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxmg4yozdkc96",
+     "by": "walt",
+     "at": "2026-12-13T22:59:48.515Z",
+     "kind": "comment",
+     "text": "This was modified with the Home Page v01-14 and should follow that."
+    },
+    {
+     "id": "mxo0qazq6xag8",
+     "by": "walt",
+     "at": "2026-12-15T01:24:02.726Z",
+     "kind": "change-request",
+     "text": "see change above"
+    }
+   ]
+  },
+  "pub-features": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T01:23:58.504Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxnzyphcbmvru",
+     "by": "walt",
+     "at": "2026-12-15T01:02:35.136Z",
+     "kind": "comment",
+     "text": "Walt's revised Features page v01-15 was delivered to GitHub in PR #1473 (riolabs-ai/alignsynch-web), titled \"AlignSynch Features Page Prototype\".  This screen should be reviewed against v01-15, not the wireframe."
+    },
+    {
+     "id": "mxo0q7qgia86b",
+     "by": "walt",
+     "at": "2026-12-15T01:23:58.504Z",
+     "kind": "change-request",
+     "text": "see change above"
+    }
+   ]
+  },
+  "pub-pricing": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T05:51:11.652Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxnzzff80v70f",
+     "by": "walt",
+     "at": "2026-12-15T01:03:08.756Z",
+     "kind": "comment",
+     "text": "Walt's revised Pricing page v01-3 was delivered to GitHub in PR #1474 (riolabs-ai/alignsynch-web), titled \"AlignSynch Pricing Page Prototype\".  It shows three plans, not the one Basic plan on this screen.  This screen should be reviewed against v01-3, not the current one-plan version."
+    },
+    {
+     "id": "mxo0q47rh0d1v",
+     "by": "walt",
+     "at": "2026-12-15T01:23:53.943Z",
+     "kind": "change-request",
+     "text": "see change above"
+    },
+    {
+     "id": "mxppppnopr19p",
+     "by": "walt",
+     "at": "2026-12-16T05:51:11.652Z",
+     "kind": "change-request",
+     "text": "(v02-4) This replaces the price and plan items in my earlier notes on this screen.  Version 2.3 keeps one plan at $9.99.  Plan and price changes are version 2.4."
+    }
+   ]
+  },
+  "pub-templates": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T02:02:34.971Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxo0jz9qwukyy",
+     "by": "walt",
+     "at": "2026-12-15T01:19:07.598Z",
+     "kind": "comment",
+     "text": "Was: See Where You Agree. Talk About the Rest.\nToBe: Line 1 - With whom would you like to share how you Feel and Wish?\nLine 2 - Hear their side too.\n\nWas: ... answer privately ...\nToBe: ... give Opinions ..."
+    },
+    {
+     "id": "mxo0py4uo55w5",
+     "by": "walt",
+     "at": "2026-12-15T01:23:46.062Z",
+     "kind": "change-request",
+     "text": "see change above"
+    },
+    {
+     "id": "mxo0rxmjsifw5",
+     "by": "walt",
+     "at": "2026-12-15T01:25:18.715Z",
+     "kind": "change-request",
+     "text": "Remove the \"Start with the Most Popular\" button."
+    },
+    {
+     "id": "mxo23v4rg8xyh",
+     "by": "walt",
+     "at": "2026-12-15T02:02:34.971Z",
+     "kind": "change-request",
+     "text": "How it Works Section at bottom:\nStep 3\nWas:  Answer Privately\nToBe: Give your Opinions\n\nWas: You answer ....\nToBe: You mark your Opinion ...."
+    }
+   ]
+  },
+  "pub-template-page": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T05:47:37.293Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxo1ltow2r3qx",
+     "by": "walt",
+     "at": "2026-12-15T01:48:33.296Z",
+     "kind": "comment",
+     "text": "Question: Can I assume the references to \"5 Aspects\", \"five Aspects\", \"The 5 Aspects\" are all dynamic and would change depending on number of aspects?"
+    },
+    {
+     "id": "mxo1wpgs5n4hl",
+     "by": "walt",
+     "at": "2026-12-15T01:57:01.036Z",
+     "kind": "change-request",
+     "text": "Was: \"Each of you answers every Aspect.\"  \nTobe: \"Each of you gives your Opinion on ever Aspect.\"  \n{there are no questions and answers}\n\nRemove: reference to $9.99 a month.\n\nHow it Works:\nWas: \"You each answer privately,...\"\nToBe: \"You each give Opinions, ...\""
+    },
+    {
+     "id": "mxppl499wa6xl",
+     "by": "walt",
+     "at": "2026-12-16T05:47:37.293Z",
+     "kind": "change-request",
+     "text": "(v02-4) This replaces the price and plan items in my earlier notes on this screen.  Version 2.3 keeps one plan at $9.99.  Plan and price changes are version 2.4."
+    }
+   ]
+  },
+  "pub-templates-from-pricing": {
+   "decisions": {},
+   "comments": [
+    {
+     "id": "mxo24pqhtywwr",
+     "by": "walt",
+     "at": "2026-12-15T02:03:14.633Z",
+     "kind": "comment",
+     "text": "This appears to be identical to pub-templates.  Hence, no comments or changes."
+    }
+   ]
+  },
+  "pub-pricing-wire": {
+   "decisions": {},
+   "comments": [
+    {
+     "id": "mxo25zpuquafp",
+     "by": "walt",
+     "at": "2026-12-15T02:04:14.226Z",
+     "kind": "comment",
+     "text": "This appears to be identical to pub-pricing.  Hence, no comments or changes here."
+    }
+   ]
+  },
+  "pub-about": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T02:04:56.609Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxo26wf5aitee",
+     "by": "walt",
+     "at": "2026-12-15T02:04:56.609Z",
+     "kind": "change-request",
+     "text": "Walt's revised About page was delivered to GitHub in PR #1475 (riolabs-ai/alignsynch-web), titled \"AlignSynch About Page Prototype\", folder prototypes/project-spec/spec-website-v2/04-about.  This screen is a wireframe.  Replace it with the latest version in PR #1475."
+    }
+   ]
+  },
+  "pub-contact": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T02:05:48.830Z"
+    }
+   },
+   "comments": []
+  },
+  "pub-blog": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T02:06:36.966Z"
+    }
+   },
+   "comments": []
+  },
+  "pub-blog-post": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T02:07:31.485Z"
+    }
+   },
+   "comments": []
+  },
+  "pub-terms": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T02:09:40.193Z"
+    }
+   },
+   "comments": []
+  },
+  "pub-privacy": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T02:09:47.993Z"
+    }
+   },
+   "comments": []
+  },
+  "pub-trust": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T05:48:21.881Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxo2is2aaddag",
+     "by": "walt",
+     "at": "2026-12-15T02:14:10.834Z",
+     "kind": "change-request",
+     "text": "Was: \"... until you have both answered.\" \nToBe: \"...until you have both given your Opinions.\"\n[there are no questions and answers]\n\nRemove: reference to $9.99 a month.\n\nAdd:  A relationship is visible only to the two people in it. No profiles, no feeds, no search. (unless you utilize the future release's \"Coach\" function)"
+    },
+    {
+     "id": "mxo2kjyipuew1",
+     "by": "walt",
+     "at": "2026-12-15T02:15:33.642Z",
+     "kind": "change-request",
+     "text": "Footer:\nWas: Your answers stay hidden from each other until you have both answered. \nToBe: Your Opinions stay hidden from each other until you have both given them in first round.\n[no questions, no answers]"
+    },
+    {
+     "id": "mxppm2nt3y3u7",
+     "by": "walt",
+     "at": "2026-12-16T05:48:21.881Z",
+     "kind": "change-request",
+     "text": "(v02-4) This replaces the price and plan items in my earlier notes on this screen.  Version 2.3 keeps one plan at $9.99.  Plan and price changes are version 2.4."
+    }
+   ]
+  },
+  "tpl-not-found-pub": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T02:15:57.110Z"
+    }
+   },
+   "comments": []
+  },
+  "touch-og": {
+   "decisions": {},
+   "comments": [
+    {
+     "id": "mxo2mg6nvhw1m",
+     "by": "walt",
+     "at": "2026-12-15T02:17:02.063Z",
+     "kind": "comment",
+     "text": "Can I assume that \"5 Aspects\" is dynamic, depending on how many there are?"
+    }
+   ]
+  },
+  "onb-modal": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T02:19:38.265Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxo2psplikcqm",
+     "by": "walt",
+     "at": "2026-12-15T02:19:38.265Z",
+     "kind": "change-request",
+     "text": "Was: Your answers stay hidden from each other until you have both answered.\nToBe: Your Opinions stay hidden from each other until you have both given them, for the first round.\n[no questions, no answers]"
+    }
+   ]
+  },
+  "auth-sign-up": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T02:46:20.789Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxo2sla9rb7mw",
+     "by": "walt",
+     "at": "2026-12-15T02:21:48.609Z",
+     "kind": "change-request",
+     "text": "Was: An account keeps your relationships and answers saved.\nToBe: An account keeps your Relationships and Opinons saved.\n[no questions, no answers]\n\nProduct News: on by default"
+    },
+    {
+     "id": "mxo2uddeg93ck",
+     "by": "walt",
+     "at": "2026-12-15T02:23:11.666Z",
+     "kind": "change-request",
+     "text": "Footer:  Your answers stay hidden from each other until you have both answered.  // \nToBe: Your Opinions stay hidden from each other until you have both given them, in first round.\nToBe:"
+    },
+    {
+     "id": "mxo3o5850euw9",
+     "by": "walt",
+     "at": "2026-12-15T02:46:20.789Z",
+     "kind": "change-request",
+     "text": "Left Side Bar: Your answers stay hidden from each other until you have both answered. // ToBe: Your Opinions stay hidden from each other until you have both given them, in first round."
+    }
+   ]
+  },
+  "auth-verify": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T02:23:49.857Z"
+    }
+   },
+   "comments": []
+  },
+  "auth-verified": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T02:24:22.743Z"
+    }
+   },
+   "comments": []
+  },
+  "onb-member": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T02:45:42.974Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxo2yz716le1f",
+     "by": "walt",
+     "at": "2026-12-15T02:26:46.573Z",
+     "kind": "change-request",
+     "text": "Remove:  This should be remove on most pages,  repeated too much, not an important feature.\nYour Privacy, in One Line\n\nYour answers stay hidden from each other until you have both answered."
+    },
+    {
+     "id": "mxo3nc1qjj1k5",
+     "by": "walt",
+     "at": "2026-12-15T02:45:42.974Z",
+     "kind": "change-request",
+     "text": "SubCategories is a new concept, and I can go with it, but those 4 are not representative buckets that includes all of the inventory:\n\npub-templates: NEW CONCEPT IN THE DATABASE:  Subcategory.  Today each template has only a CategoryID (1 = Business, 2 = Personal).  Add a Subcategory (bucket) field so every template belongs to one Category and one Subcategory.  Each template keeps its existing CategoryID.  A Subcategory can hold templates from both Categories.  Use the 7 Subcategories below, in this order, as the catalog filter.\n\n1. Work: Staff-Manager, Coworkers, Project Manager-Team Member, Teammates\n2. Couples: Spouses, Girlfriend-Boyfriend, Dating, Committed Significant Others, Friends-With-Benefits, SexualPartners\n3. Commercial: Customer-Vendor Product, Customer-Vendor Service, Business Partners, Investor-SponsorEntrepreneur, Co-Founders\n4. Family: Parent-Child, Father-Son, Father-Daughter, Mother-Son, Mother-Daughter, Siblings, Brother-Sister, Sisters, Brothers\n5. Home and Housing: HOA Board Member-Homeowner, SierraVista BoardMmbr-Owner, Tenant-Landlord, Neighbors, Roommates, Household Hiccups\n6. Friends: Friends, GuyFriends, GalFriends, GuyFriend-GalFriend\n7. School and Care: Parent-Teacher, Teacher-Student, Patient-CareGiver\n\nWe, of course, do not need to list them all for each subcategory, as I assume they will see the list when they click the filter."
+    }
+   ]
+  },
+  "onb-assist-s1": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T02:47:27.515Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxo3rwqwg4009",
+     "by": "walt",
+     "at": "2026-12-15T02:49:16.424Z",
+     "kind": "comment",
+     "text": "great"
+    }
+   ]
+  },
+  "onb-assist-s2": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T02:49:03.428Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxo3rmpwv2t21",
+     "by": "walt",
+     "at": "2026-12-15T02:49:03.428Z",
+     "kind": "approval",
+     "text": "great"
+    },
+    {
+     "id": "mxo4u2g319dze",
+     "by": "walt",
+     "at": "2026-12-15T03:18:56.739Z",
+     "kind": "comment",
+     "text": "This has 3 tolerances: Strict, Standard, Relaxed.  This is great, I welcome, love it.  Note it does not match wiz-s2 with the usual Soft and Full."
+    }
+   ]
+  },
+  "onb-assist-s3": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T02:57:55.492Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxo4319geecyf",
+     "by": "walt",
+     "at": "2026-12-15T02:57:55.492Z",
+     "kind": "change-request",
+     "text": "Was: What Will You Each Answer?  //  ToBe: What Will You Each Give Opinions On?\n[no questions, no answers]  ///\n\nQuestion:  I assume \"Five Aspects\" (in two places is dynamic? ///  \n\nWas: Picking one fills in its question and scale ends.\nToBe: Picking one fills in it's Aspect Description and default Values.\n[no questions, no answers] ///\n\nQuestion: Do they have to pick from the list.  They need to be able to do freeform too. /// \nWas: About 3 minutes for Elena to answer. \nToBe: About 3 minutes for Elena to give Opinions. ///\nWas: Preview · What Elena Answers.  \nToBe:  Preview · What Elena Gives Opinion On"
+    }
+   ]
+  },
+  "onb-assist-s4": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T02:58:30.494Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxo43s9q4ctqo",
+     "by": "walt",
+     "at": "2026-12-15T02:58:30.494Z",
+     "kind": "change-request",
+     "text": "great"
+    }
+   ]
+  },
+  "onb-assist-s5": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T05:48:48.084Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxo47x6u0bt6y",
+     "by": "walt",
+     "at": "2026-12-15T03:01:43.494Z",
+     "kind": "change-request",
+     "text": "Remove: reference to: $9.99 a month ///\n\nWas: Your answers, only after you have both answered.\nToBe: Your Opinions, only after you have both given them. ///\n\nWas: Your answers before they finish theirs.\nToBe: Your Opinions before they have given theirs, during the first round."
+    },
+    {
+     "id": "mxppmmvo39w5k",
+     "by": "walt",
+     "at": "2026-12-16T05:48:48.084Z",
+     "kind": "change-request",
+     "text": "(v02-4) This replaces the price and plan items in my earlier notes on this screen.  Version 2.3 keeps one plan at $9.99.  Plan and price changes are version 2.4."
+    }
+   ]
+  },
+  "wiz-s1": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T03:12:47.134Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxo4m59ap13r8",
+     "by": "walt",
+     "at": "2026-12-15T03:12:47.134Z",
+     "kind": "approval",
+     "text": "great!"
+    }
+   ]
+  },
+  "wiz-s2": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T03:20:07.318Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxo4vkwmybqrs",
+     "by": "walt",
+     "at": "2026-12-15T03:20:07.318Z",
+     "kind": "approval",
+     "text": "Great!  Just note that it differs from onb-assist-s2: Strict, Standard, Relaxed.  (these 3 are very nice, I welcome, but not required.)"
+    }
+   ]
+  },
+  "wiz-s3": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T03:32:33.583Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxo5bkq7kjd8o",
+     "by": "walt",
+     "at": "2026-12-15T03:32:33.583Z",
+     "kind": "change-request",
+     "text": "In Aspect Edit Mode ...\nWas: A short name, like Old Roles.  ToBe: The Topic you will express how you Feel and Wish.  /// \nWas: Prompt,\nToBe: Description [technically the AspectHoverHelp]  ///  \nWas: The question you both answer.  ToBe: The description of the Topic you both give Opinions on. ///"
+    }
+   ]
+  },
+  "wiz-s4": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T03:38:09.643Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxo5dt9jz4ccq",
+     "by": "walt",
+     "at": "2026-12-15T03:34:17.959Z",
+     "kind": "change-request",
+     "text": "Fantastic, except ...Was: So your answers ...  \nToBe: So your Opinions ...."
+    },
+    {
+     "id": "mxo5is17oaz8w",
+     "by": "walt",
+     "at": "2026-12-15T03:38:09.643Z",
+     "kind": "approval",
+     "text": "Great!"
+    }
+   ]
+  },
+  "wiz-s5": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T03:40:04.634Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxo5l8reoorme",
+     "by": "walt",
+     "at": "2026-12-15T03:40:04.634Z",
+     "kind": "approval",
+     "text": "Fantastic."
+    }
+   ]
+  },
+  "wiz-s5-plan": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T05:49:08.671Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxo5ndd4t4622",
+     "by": "walt",
+     "at": "2026-12-15T03:41:43.912Z",
+     "kind": "change-request",
+     "text": "All Great, except ...Remove: reference to: $9.99 / month.  Do not want to chase this down all over when changed.  We will have more than 1 plan."
+    },
+    {
+     "id": "mxppn2rjh9p8w",
+     "by": "walt",
+     "at": "2026-12-16T05:49:08.671Z",
+     "kind": "change-request",
+     "text": "(v02-4) This replaces the price and plan items in my earlier notes on this screen.  Version 2.3 keeps one plan at $9.99.  Plan and price changes are version 2.4."
+    }
+   ]
+  },
+  "wiz-from-mt": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T03:43:08.452Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxo5p3jghog2o",
+     "by": "walt",
+     "at": "2026-12-15T03:43:04.492Z",
+     "kind": "comment",
+     "text": "Great!  Seems identical to other Stage 1."
+    }
+   ]
+  },
+  "wiz-edit-invited": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T03:44:00.945Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxo5qb3lyyblg",
+     "by": "walt",
+     "at": "2026-12-15T03:44:00.945Z",
+     "kind": "approval",
+     "text": "Great."
+    }
+   ]
+  },
+  "wiz-create-failed": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T03:45:20.911Z"
+    }
+   },
+   "comments": []
+  },
+  "auth-sign-in": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T03:46:24.518Z"
+    }
+   },
+   "comments": []
+  },
+  "auth-sign-in-out": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T03:47:05.849Z"
+    }
+   },
+   "comments": []
+  },
+  "auth-sign-in-error": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T03:47:27.404Z"
+    }
+   },
+   "comments": []
+  },
+  "auth-session-expired": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T03:48:30.720Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxo5w39cu6hfc",
+     "by": "walt",
+     "at": "2026-12-15T03:48:30.720Z",
+     "kind": "approval",
+     "text": "Fine.  30 days is very lenient and long."
+    }
+   ]
+  },
+  "auth-magic-link": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T03:48:56.531Z"
+    }
+   },
+   "comments": []
+  },
+  "auth-forgot": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T03:49:09.196Z"
+    }
+   },
+   "comments": []
+  },
+  "auth-forgot-sent": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T03:49:33.929Z"
+    }
+   },
+   "comments": []
+  },
+  "auth-reset": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T03:49:52.733Z"
+    }
+   },
+   "comments": []
+  },
+  "auth-reset-expired": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T03:50:09.353Z"
+    }
+   },
+   "comments": []
+  },
+  "join-s1": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T03:55:35.628Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxo6574c9wanu",
+     "by": "walt",
+     "at": "2026-12-15T03:55:35.628Z",
+     "kind": "change-request",
+     "text": "Can I assume these are dynamic?: same 5 Aspects. The 5 Aspects.  ///  \nWas: You each answer ..\nToBe: You each give your Opinion for ... /// \nWas: You each answer twice per Aspect:  \n ToBe: You each give your Opinion twice per Aspect:  ///  \nWas: Answers one step apart still count as aligned.  \nToBe: Opinions that are one notch or number apart still count as aligned."
+    }
+   ]
+  },
+  "join-s2": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T03:55:56.162Z"
+    }
+   },
+   "comments": []
+  },
+  "join-s3": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T04:05:23.205Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxo6hshxiv36o",
+     "by": "walt",
+     "at": "2026-12-15T04:05:23.205Z",
+     "kind": "change-request",
+     "text": "Very good, except ...Was: your first Assessment opens.  ToBe: your first Alignment View and Talking Points.\n[no questions, no answers, no assessments]"
+    }
+   ]
+  },
+  "prv-consent": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T04:08:12.273Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxo6ley93k8v1",
+     "by": "walt",
+     "at": "2026-12-15T04:08:12.273Z",
+     "kind": "change-request",
+     "text": "Was: have both answered.  ToBe: have both given Opinions. /// \nWas: your answers.  ToBe: your Opinions.  ///  \nAnonymous Usage Counts - I would want all usage counts and site activity and do now want ability to opt out of that."
+    }
+   ]
+  },
+  "dash-c-first": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T04:12:18.838Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxo6qp7a5n1vk",
+     "by": "walt",
+     "at": "2026-12-15T04:12:18.838Z",
+     "kind": "change-request",
+     "text": "Same Question:  Five Aspects - is that dynamic? ///  \nWas: ...both answered, your answers ...  ToBe: ...both given Opinions, your Opinions ... ///  \nWas: Start with the widest Gap.  \nToBe: Start with the widest Opinion Gap."
+    }
+   ]
+  },
+  "join-landed": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T04:24:45.942Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxo76po68p3qp",
+     "by": "walt",
+     "at": "2026-12-15T04:24:45.942Z",
+     "kind": "change-request",
+     "text": "Fantastic. ///  Note: the Align Dial says Stage 6, should be 1.  ///  Question:  I assume this is dynamic> 5 Aspects, about 3 minutes.  ///\nWas: Start Your First Assessment. \nToBe: Start Giving Your First Opinions. ///\nWas: Your answers stay .. ToBe: Your Opinions stay .. ///\nButton Was: Start Assessment.  ToBe:  Start Opinions. ///\nDiscussion Tab - Was: Say why this relationship matters to you.  ToBe (add more): Say why this relationship matters to you or other comment about the Relationship in general, not about a specific Aspect.  ///   Aspects Tab - Was: Both answers appear here ...  ToBe: Both Opinions appear here ... ///"
+    }
+   ]
+  },
+  "join-decline": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T04:25:30.355Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxo77nxv5ggyb",
+     "by": "walt",
+     "at": "2026-12-15T04:25:30.355Z",
+     "kind": "approval",
+     "text": "Great"
+    }
+   ]
+  },
+  "err-invite-expired": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T04:25:44.343Z"
+    }
+   },
+   "comments": []
+  },
+  "err-invite-used": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T04:26:01.959Z"
+    }
+   },
+   "comments": []
+  },
+  "dash-i-first": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T04:27:50.028Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxo7anpol2yon",
+     "by": "walt",
+     "at": "2026-12-15T04:27:50.028Z",
+     "kind": "change-request",
+     "text": "Excellent //  Was: they answer in private,  ToBe:  they give Opinions in private,"
+    }
+   ]
+  },
+  "dash-i": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T06:42:22.193Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxoc3o8hqjjx7",
+     "by": "walt",
+     "at": "2026-12-15T06:42:22.193Z",
+     "kind": "change-request",
+     "text": "Was: Your answers in 3 relationships ..  ToBe: Your Opinions in 3 relationships ..  ///  Suggest a label or title to the page to tell what page this is."
+    }
+   ]
+  },
+  "dash-c": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T06:44:49.600Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxoc5rwvshe64",
+     "by": "walt",
+     "at": "2026-12-15T06:44:00.271Z",
+     "kind": "change-request",
+     "text": "Was: Answer Round 1.  ToBe: Give Opinions Round 1 ///  Was: Marcus can’t see your answers ..  ToBe: Marcus can’t see your Opinions"
+    },
+    {
+     "id": "mxoc6tz4a9fyj",
+     "by": "walt",
+     "at": "2026-12-15T06:44:49.600Z",
+     "kind": "change-request",
+     "text": "Suggest a label or title to the page to tell what page this is."
+    }
+   ]
+  },
+  "app-myrel": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T06:48:25.211Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxocbgcbzbrjc",
+     "by": "walt",
+     "at": "2026-12-15T06:48:25.211Z",
+     "kind": "change-request",
+     "text": "Status Tiles for Aspects likely need to be vertical to allow 7,9,12 or more Aspects. ///  Was: Results appear once you both answer.  ToBe: Results appear once you both give Opinons.  ///"
+    }
+   ]
+  },
+  "app-myrel-empty": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T06:50:58.580Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxoceqok599hz",
+     "by": "walt",
+     "at": "2026-12-15T06:50:58.580Z",
+     "kind": "change-request",
+     "text": "Was: invite one person, and see where you agree.  ToBe: give your Opinons, invite one person, and see where you agree.  ///  Remove: Start From Brother-Sister.  Not sure why anyone would want that 1 only."
+    }
+   ]
+  },
+  "dash-admin": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T07:00:14.792Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxocqnuw47wq3",
+     "by": "walt",
+     "at": "2026-12-15T07:00:14.792Z",
+     "kind": "change-request",
+     "text": "Was: Ready-made patterns from the token registry.  ToBe: Handy ready-made word combinations to use for Relationship Name.  [not sure what functionality this is?  Does the name above stay and this an an alias?]  /// \n Was: Answer the Assessment.  ToBe: Give Opinions.  ///   Was: Answer Reminders for Elena.  ToBe: Opinion Reminders for Elena.  ///   Was: every 2 days until she answers.  ToBe:  every 2 days until she gives Opinions.  ///   Was: Answers stay readable ... ToBe: Opinions stay readable ... ///  [No Questions, No Answers, No Assessments]  ///  Was: Relationship Settings. ToBe: Extra Relationship Settings."
+    }
+   ]
+  },
+  "notif": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T07:01:47.860Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxocsno47wtx2",
+     "by": "walt",
+     "at": "2026-12-15T07:01:47.860Z",
+     "kind": "change-request",
+     "text": "Excellent.  Was: Elena answered Round 1.  ToBe: Elena gave Opinions Round 1."
+    }
+   ]
+  },
+  "notif-c": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T07:02:52.106Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxocu18qby3pf",
+     "by": "walt",
+     "at": "2026-12-15T07:02:52.106Z",
+     "kind": "change-request",
+     "text": "Was: You both answered Round 1. ToBe: You both gave Opinions Round 1."
+    }
+   ]
+  },
+  "notif-empty": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T07:03:34.459Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxocuxx7j8ab2",
+     "by": "walt",
+     "at": "2026-12-15T07:03:34.459Z",
+     "kind": "change-request",
+     "text": "Was: when someone answers.  ToBe: when someone gives Opinions"
+    }
+   ]
+  },
+  "app-start": {
+   "decisions": {},
+   "comments": [
+    {
+     "id": "mxocwa6wilxf5",
+     "by": "walt",
+     "at": "2026-12-15T07:04:37.016Z",
+     "kind": "comment",
+     "text": "This is labelled \"Superseded\", so I assume ignore."
+    }
+   ]
+  },
+  "rd-draft": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T07:07:25.973Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxoczwk5b0ksk",
+     "by": "walt",
+     "at": "2026-12-15T07:07:25.973Z",
+     "kind": "change-request",
+     "text": "Aspects Tab:  Was: Both answers appear ...  ToBe: Both sets of Opinions appear"
+    },
+    {
+     "id": "mxod1a7ebmuk4",
+     "by": "walt",
+     "at": "2026-12-15T07:08:30.314Z",
+     "kind": "comment",
+     "text": "I do not think this is Stage 6 as indicator shows."
+    }
+   ]
+  },
+  "rd-draft-members": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T07:09:03.373Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxod1j4aprhrt",
+     "by": "walt",
+     "at": "2026-12-15T07:08:41.866Z",
+     "kind": "comment",
+     "text": "I do not think this is Stage 6 as indicator shows."
+    },
+    {
+     "id": "mxod1zpqt1koq",
+     "by": "walt",
+     "at": "2026-12-15T07:09:03.374Z",
+     "kind": "change-request",
+     "text": "Aspects Tab: Was: Both answers appear ... ToBe: Both sets of Opinions appear"
+    }
+   ]
+  },
+  "rd-draft-saved": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T07:09:46.993Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxod58q4sxase",
+     "by": "walt",
+     "at": "2026-12-15T07:11:35.020Z",
+     "kind": "comment",
+     "text": "I do not think this is Stage 6 as indicator shows."
+    }
+   ]
+  },
+  "rd-invite-cancelled": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T07:11:05.512Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxod5c2m0kxj1",
+     "by": "walt",
+     "at": "2026-12-15T07:11:39.358Z",
+     "kind": "comment",
+     "text": "I do not think this is Stage 6 as indicator shows."
+    }
+   ]
+  },
+  "rd-invited": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T07:12:02.205Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxod5tp9p4pgq",
+     "by": "walt",
+     "at": "2026-12-15T07:12:02.205Z",
+     "kind": "approval",
+     "text": "I do not think this is Stage 6 as indicator shows."
+    }
+   ]
+  },
+  "rd-invited-members": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T07:12:58.829Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxod6k04x8d78",
+     "by": "walt",
+     "at": "2026-12-15T07:12:36.292Z",
+     "kind": "comment",
+     "text": "I do not think this is Stage 6 as indicator shows."
+    }
+   ]
+  },
+  "rd-invited-aspects": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T07:14:24.593Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxod8vkhnyf2t",
+     "by": "walt",
+     "at": "2026-12-15T07:14:24.593Z",
+     "kind": "change-request",
+     "text": "Was: Both answers appear here.  ToBe:  Both sets of Opinions appear here"
+    },
+    {
+     "id": "mxod9j9mc2tsr",
+     "by": "walt",
+     "at": "2026-12-15T07:14:55.306Z",
+     "kind": "comment",
+     "text": "I do not think this is Stage 6 as indicator shows."
+    }
+   ]
+  },
+  "rd-invited-payment": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T07:15:30.134Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxod9potnatgv",
+     "by": "walt",
+     "at": "2026-12-15T07:15:03.629Z",
+     "kind": "comment",
+     "text": "I do not think this is Stage 6 as indicator shows."
+    }
+   ]
+  },
+  "rd-joined-i": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T07:16:44.265Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxodbui2idqzk",
+     "by": "walt",
+     "at": "2026-12-15T07:16:43.178Z",
+     "kind": "comment",
+     "text": "I do not think this is Stage 6 as indicator shows."
+    }
+   ]
+  },
+  "rd-joined-c": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T07:17:10.072Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxodceex5qcmj",
+     "by": "walt",
+     "at": "2026-12-15T07:17:08.985Z",
+     "kind": "comment",
+     "text": "I do not think this is Stage 6 as indicator shows."
+    }
+   ]
+  },
+  "rd-waiting-i": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T07:18:58.335Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxodeqsf6jpuf",
+     "by": "walt",
+     "at": "2026-12-15T07:18:58.335Z",
+     "kind": "change-request",
+     "text": "I do not think this is Stage 6 as indicator shows.  ///  Was: Nothing to do until she answers.  ToBe: Nothing to do until she gives her Opinions."
+    },
+    {
+     "id": "mxodfnyvlj5jj",
+     "by": "walt",
+     "at": "2026-12-15T07:19:41.335Z",
+     "kind": "comment",
+     "text": "I think we need to gather the persons sex, so that we get the pronouns correct (she, he, her, him....)"
+    }
+   ]
+  },
+  "rd-waiting-c": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T07:20:32.139Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxodgqf1sx6vj",
+     "by": "walt",
+     "at": "2026-12-15T07:20:31.165Z",
+     "kind": "comment",
+     "text": "I do not think this is Stage 6 as indicator shows."
+    }
+   ]
+  },
+  "rd-live-i": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T07:23:36.672Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxodkpk0n80gk",
+     "by": "walt",
+     "at": "2026-12-15T07:23:36.672Z",
+     "kind": "change-request",
+     "text": "Marcus comment Was: Seeing our answers ...  ToBe: Seeing our Opinions.... /// Summary Tiles of each aspect Gap needs to be vertical to handle more, unless you just give a count for each Gap."
+    }
+   ]
+  },
+  "rd-live-c": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T07:26:21.440Z"
+    }
+   },
+   "comments": []
+  },
+  "rd-live-aspects-i": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T07:33:31.303Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxodxgdjtnkm9",
+     "by": "walt",
+     "at": "2026-12-15T07:33:31.303Z",
+     "kind": "change-request",
+     "text": "Globally:  Was: Wish How Each Wants It.  ToBe: WISH it to SLOWLY change. [there is a big difference between \"How you want it\" and \"How you wish it to SLOWLY change\".  The whole premise is SOFT request wish, not DEMAND Now.]"
+    }
+   ]
+  },
+  "rd-live-aspects-c": {
+   "decisions": {},
+   "comments": [
+    {
+     "id": "mxoe2g9qtvsbf",
+     "by": "walt",
+     "at": "2026-12-15T07:37:24.446Z",
+     "kind": "comment",
+     "text": "Not clear where the \"Accept or Decline\" function is on this page."
+    }
+   ]
+  },
+  "rd-live-members-i": {
+   "decisions": {},
+   "comments": [
+    {
+     "id": "mxoe4pmhtcv9o",
+     "by": "walt",
+     "at": "2026-12-15T07:39:09.881Z",
+     "kind": "comment",
+     "text": "In all the Stage 6 pages, what does this mean \"Align stays live until the relationship closes.\"  What is \"closes\"?  Objective is that it is open forever."
+    }
+   ]
+  },
+  "rd-live-members-c": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T07:40:05.689Z"
+    }
+   },
+   "comments": []
+  },
+  "rd-trial-payment": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T07:40:43.930Z"
+    }
+   },
+   "comments": []
+  },
+  "rd-trial-ended-i": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T07:41:52.639Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxoe877jlg8o6",
+     "by": "walt",
+     "at": "2026-12-15T07:41:52.639Z",
+     "kind": "change-request",
+     "text": "Was: Your results ...  ToBe: Your Opinions ..."
+    }
+   ]
+  },
+  "rd-trial-ended-i-pay": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T07:42:27.843Z"
+    }
+   },
+   "comments": []
+  },
+  "rd-trial-ended-c": {
+   "decisions": {},
+   "comments": [
+    {
+     "id": "mxoedma4fvsx1",
+     "by": "walt",
+     "at": "2026-12-15T07:46:05.452Z",
+     "kind": "comment",
+     "text": "Not clear the Trial has Ended.  Maybe you intended the Counterparty to not get that fact?  I think they need to know."
+    }
+   ]
+  },
+  "rd-extra-week": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T07:47:15.660Z"
+    }
+   },
+   "comments": []
+  },
+  "rd-paused-i": {
+   "decisions": {},
+   "comments": [
+    {
+     "id": "mxoehiwmtt8ft",
+     "by": "walt",
+     "at": "2026-12-15T07:49:07.702Z",
+     "kind": "comment",
+     "text": "Not sure it is clear that Pausing is caused by Non-payment.  I did find this in the very lower left, but took too much looking."
+    }
+   ]
+  },
+  "rd-paused-i-pay": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T07:49:48.917Z"
+    }
+   },
+   "comments": []
+  },
+  "as-answer": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T08:00:30.219Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxoew5jfium2e",
+     "by": "walt",
+     "at": "2026-12-15T08:00:30.219Z",
+     "kind": "change-request",
+     "text": "Globally: Was: Wish How Each Wants It. (or how you want it) ToBe: WISH it to SLOWLY change. [there is a big difference]  ///   \nGlobal, No Answers, No Questions, No Assessment."
+    }
+   ]
+  },
+  "as-answer-c": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T08:00:42.040Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxoewensgxvze",
+     "by": "walt",
+     "at": "2026-12-15T08:00:42.040Z",
+     "kind": "change-request",
+     "text": "Globally: Was: Wish How Each Wants It. (or how you want it) ToBe: WISH it to SLOWLY change. [there is a big difference]  ///   \nGlobal, No Answers, No Questions, No Assessment."
+    }
+   ]
+  },
+  "as-paused": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T08:01:54.758Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxoexyrq7nkdu",
+     "by": "walt",
+     "at": "2026-12-15T08:01:54.758Z",
+     "kind": "change-request",
+     "text": "Global, No Answers, No Questions, No Assessment. /// Was: Answering is... ToBe: Opinions are ...."
+    }
+   ]
+  },
+  "as-paused-c": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T08:02:12.219Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxoeyc8rdv6nw",
+     "by": "walt",
+     "at": "2026-12-15T08:02:12.219Z",
+     "kind": "change-request",
+     "text": "Global, No Answers, No Questions, No Assessment. /// Was: Answering is... ToBe: Opinions are ...."
+    }
+   ]
+  },
+  "as-lapsed": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T08:02:58.419Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxoezbw3fdvqq",
+     "by": "walt",
+     "at": "2026-12-15T08:02:58.419Z",
+     "kind": "change-request",
+     "text": "Global, No Answers, No Questions, No Assessment. /// Was: Answering is... ToBe: Opinions are .... //  Was: Your answers ...  ToBe:  Your Opinions...."
+    }
+   ]
+  },
+  "as-lapsed-c": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T08:03:16.833Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxoezq3l4i58h",
+     "by": "walt",
+     "at": "2026-12-15T08:03:16.833Z",
+     "kind": "change-request",
+     "text": "Global, No Answers, No Questions, No Assessment. /// Was: Answering is... ToBe: Opinions are .... // Was: Your answers ... ToBe: Your Opinions...."
+    }
+   ]
+  },
+  "align": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T19:12:40.241Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxof39hm6ajvx",
+     "by": "walt",
+     "at": "2026-12-15T08:06:01.930Z",
+     "kind": "change-request",
+     "text": "Was: Both answers...  ToBe:  Both Opinions ... ///  Globally: Was: Wish How Each Wants It. ToBe: WISH it to SLOWLY change. [there is a big difference between \"How you want it\" and \"How you wish it to SLOWLY change\". The whole premise is SOFT request wish, not DEMAND Now.]"
+    },
+    {
+     "id": "mxp2wkdtiiwnu",
+     "by": "walt",
+     "at": "2026-12-15T19:12:40.241Z",
+     "kind": "change-request",
+     "text": "How to Read an Opinion Gap box: Was: \"Both of you answer on the same 1-5 scale.\"  ToBe: \"Both of you share your Opinions on the same 1-5 scale.\""
+    }
+   ]
+  },
+  "as-locked": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T08:07:08.506Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxof4msde6vqf",
+     "by": "walt",
+     "at": "2026-12-15T08:07:05.821Z",
+     "kind": "change-request",
+     "text": "Global, No Answers, No Questions, No Assessment."
+    }
+   ]
+  },
+  "chat-all": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T08:08:03.197Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxof5v2564q30",
+     "by": "walt",
+     "at": "2026-12-15T08:08:03.197Z",
+     "kind": "approval",
+     "text": "Great!"
+    }
+   ]
+  },
+  "chat-rel": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T08:08:43.464Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxof6q4o0u533",
+     "by": "walt",
+     "at": "2026-12-15T08:08:43.464Z",
+     "kind": "approval",
+     "text": "Great!"
+    }
+   ]
+  },
+  "chat-rel-invited": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T08:09:07.524Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxof78p00oj21",
+     "by": "walt",
+     "at": "2026-12-15T08:09:07.524Z",
+     "kind": "approval",
+     "text": "Great!"
+    }
+   ]
+  },
+  "chat-rel-paused": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T08:09:39.504Z"
+    }
+   },
+   "comments": []
+  },
+  "tpl-library": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T08:11:20.536Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxofa3btrpv0v",
+     "by": "walt",
+     "at": "2026-12-15T08:11:20.537Z",
+     "kind": "change-request",
+     "text": "Remove: Featured Template.  ///  I think we have 7 subcategories to filter.  See other change."
+    },
+    {
+     "id": "mxofem4av5alk",
+     "by": "walt",
+     "at": "2026-12-15T08:14:51.514Z",
+     "kind": "comment",
+     "text": "Maybe \"Trending Template\" instead of Featured?"
+    }
+   ]
+  },
+  "tpl-mine": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T08:12:07.441Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxofb3ip1obst",
+     "by": "walt",
+     "at": "2026-12-15T08:12:07.441Z",
+     "kind": "approval",
+     "text": "great"
+    }
+   ]
+  },
+  "tpl-mine-empty": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T08:12:40.273Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxofbsup53mww",
+     "by": "walt",
+     "at": "2026-12-15T08:12:40.273Z",
+     "kind": "approval",
+     "text": "Great!"
+    }
+   ]
+  },
+  "tpl-work": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T08:13:48.189Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxofd999738wi",
+     "by": "walt",
+     "at": "2026-12-15T08:13:48.189Z",
+     "kind": "change-request",
+     "text": "I think we have 7 subcategories to filter, not 5. See other change for list."
+    },
+    {
+     "id": "mxoffkjdtscxf",
+     "by": "walt",
+     "at": "2026-12-15T08:15:36.121Z",
+     "kind": "comment",
+     "text": "1. Work: Staff-Manager, Coworkers, Project Manager-Team Member, Teammates\n2. Couples: Spouses, Girlfriend-Boyfriend, Dating, Committed Significant Others, Friends-With-Benefits, SexualPartners\n3. Commercial: Customer-Vendor Product, Customer-Vendor Service, Business Partners, Investor-SponsorEntrepreneur, Co-Founders\n4. Family: Parent-Child, Father-Son, Father-Daughter, Mother-Son, Mother-Daughter, Siblings, Brother-Sister, Sisters, Brothers\n5. Home and Housing: HOA Board Member-Homeowner, SierraVista BoardMmbr-Owner, Tenant-Landlord, Neighbors, Roommates, Household Hiccups\n6. Friends: Friends, GuyFriends, GalFriends, GuyFriend-GalFriend\n7. School and Care: Parent-Teacher, Teacher-Student, Patient-CareGiver"
+    }
+   ]
+  },
+  "tpl-in-app": {
+   "decisions": {},
+   "comments": [
+    {
+     "id": "mxofjg4gq97ko",
+     "by": "walt",
+     "at": "2026-12-15T08:18:37.024Z",
+     "kind": "comment",
+     "text": "Seems like commented and requested changes on this already.  How did you come up with \"Themes\"?  do you have a set of Themes for every template set of Aspects?"
+    }
+   ]
+  },
+  "tpl-mt-detail": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T08:19:50.772Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxofl110ko95g",
+     "by": "walt",
+     "at": "2026-12-15T08:19:50.772Z",
+     "kind": "approval",
+     "text": "great!"
+    }
+   ]
+  },
+  "tpl-mt-detail-unused": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T08:20:24.844Z"
+    }
+   },
+   "comments": []
+  },
+  "tpl-proposal": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T08:25:07.198Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxofqq7xzb16t",
+     "by": "walt",
+     "at": "2026-12-15T08:24:16.701Z",
+     "kind": "change-request",
+     "text": "Was: Only the Aspects and wording are sent.  ToBe: No names, Opinions, or comments are shared.  ///  Was: No names, answers or comments are shared. ToBe: No names, Opinions, or comments are shared."
+    },
+    {
+     "id": "mxofrt6mnd8xd",
+     "by": "walt",
+     "at": "2026-12-15T08:25:07.198Z",
+     "kind": "change-request",
+     "text": "I see that the 5 filters are called \"Categories\".  We had Business and Personal as Categories, hence, these would be SubCategories."
+    }
+   ]
+  },
+  "tpl-not-found": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T08:25:29.053Z"
+    }
+   },
+   "comments": []
+  },
+  "tb-new": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T08:35:17.306Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxog4vy24hsuo",
+     "by": "walt",
+     "at": "2026-12-15T08:35:17.306Z",
+     "kind": "change-request",
+     "text": "Was: \"One-Line Summary (Optional)\" ToBe: One-Line Summary or Objective.  [it is required] ///  Same 7 SubCategories, not 5 Categories.  /// I do not understand this:  Default Relationship Name (Optional).  why is there an alternate or alias?  ///  Was: The topics you each answer. Pick from the library to fill the question and scale ends, or write your own.  ToBe: The topics you each give Opinions on. Pick from the library to fill the Aspects and scale Values, or write your own.  ///  Was: Picking a library Aspect fills its question and both scale ends.  ToBe: Picking a library Aspect fills its Title and both Value scale ends.  ///  Was: Every question asks, not tells.  ToBe: Every Aspect asks, not tells.  [not sure what that means]"
+    },
+    {
+     "id": "mxog65mu6scuj",
+     "by": "walt",
+     "at": "2026-12-15T08:36:16.518Z",
+     "kind": "comment",
+     "text": "I like the 3 Tolerances."
+    }
+   ]
+  },
+  "tb-edit": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T08:36:50.574Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxog68aped0yk",
+     "by": "walt",
+     "at": "2026-12-15T08:36:19.969Z",
+     "kind": "comment",
+     "text": "I like the 3 Tolerances."
+    },
+    {
+     "id": "mxog6vwuwjzpn",
+     "by": "walt",
+     "at": "2026-12-15T08:36:50.574Z",
+     "kind": "change-request",
+     "text": "Was: \"One-Line Summary (Optional)\" ToBe: One-Line Summary or Objective. [it is required] /// Same 7 SubCategories, not 5 Categories. /// I do not understand this: Default Relationship Name (Optional). why is there an alternate or alias? /// Was: The topics you each answer. Pick from the library to fill the question and scale ends, or write your own. ToBe: The topics you each give Opinions on. Pick from the library to fill the Aspects and scale Values, or write your own. /// Was: Picking a library Aspect fills its question and both scale ends. ToBe: Picking a library Aspect fills its Title and both Value scale ends. /// Was: Every question asks, not tells. ToBe: Every Aspect asks, not tells. [not sure what that means]"
+    }
+   ]
+  },
+  "tb-cofounders": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T08:37:17.694Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxog7gu6dxskq",
+     "by": "walt",
+     "at": "2026-12-15T08:37:17.694Z",
+     "kind": "change-request",
+     "text": "Was: \"One-Line Summary (Optional)\" ToBe: One-Line Summary or Objective. [it is required] /// Same 7 SubCategories, not 5 Categories. /// I do not understand this: Default Relationship Name (Optional). why is there an alternate or alias? /// Was: The topics you each answer. Pick from the library to fill the question and scale ends, or write your own. ToBe: The topics you each give Opinions on. Pick from the library to fill the Aspects and scale Values, or write your own. /// Was: Picking a library Aspect fills its question and both scale ends. ToBe: Picking a library Aspect fills its Title and both Value scale ends. /// Was: Every question asks, not tells. ToBe: Every Aspect asks, not tells. [not sure what that means]"
+    },
+    {
+     "id": "mxog7mxctua7u",
+     "by": "walt",
+     "at": "2026-12-15T08:37:25.584Z",
+     "kind": "comment",
+     "text": "I like the 3 Tolerances."
+    }
+   ]
+  },
+  "pay-billing": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T05:49:31.005Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxp1da16l45n1",
+     "by": "walt",
+     "at": "2026-12-15T18:29:40.746Z",
+     "kind": "change-request",
+     "text": "Great. Except we have 3 payment plans.  Remove hard code reference to $9.99"
+    },
+    {
+     "id": "mxppnjzx8245s",
+     "by": "walt",
+     "at": "2026-12-16T05:49:31.005Z",
+     "kind": "change-request",
+     "text": "(v02-4) This replaces the price and plan items in my earlier notes on this screen.  Version 2.3 keeps one plan at $9.99.  Plan and price changes are version 2.4."
+    }
+   ]
+  },
+  "bill-trial": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T18:30:24.994Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxp1e86ab5eix",
+     "by": "walt",
+     "at": "2026-12-15T18:30:24.994Z",
+     "kind": "approval",
+     "text": "excellent"
+    }
+   ]
+  },
+  "bill-extra": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T18:31:06.110Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxp1f3we5pprz",
+     "by": "walt",
+     "at": "2026-12-15T18:31:06.110Z",
+     "kind": "approval",
+     "text": "excellent"
+    }
+   ]
+  },
+  "bill-card-added": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T18:31:39.694Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxp1fttat6zti",
+     "by": "walt",
+     "at": "2026-12-15T18:31:39.694Z",
+     "kind": "approval",
+     "text": "excellent"
+    }
+   ]
+  },
+  "rd-live-card": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T18:32:45.238Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxp1h8dy399j7",
+     "by": "walt",
+     "at": "2026-12-15T18:32:45.238Z",
+     "kind": "approval",
+     "text": "great"
+    }
+   ]
+  },
+  "bill-renewal": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T18:33:31.126Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxp1i7smmy96q",
+     "by": "walt",
+     "at": "2026-12-15T18:33:31.126Z",
+     "kind": "approval",
+     "text": "great"
+    }
+   ]
+  },
+  "bill-failed": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T18:33:57.151Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxp1irvjm0eqq",
+     "by": "walt",
+     "at": "2026-12-15T18:33:57.151Z",
+     "kind": "approval",
+     "text": "good"
+    }
+   ]
+  },
+  "bill-final": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T18:34:36.748Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxp1jmfg2c9v0",
+     "by": "walt",
+     "at": "2026-12-15T18:34:36.748Z",
+     "kind": "approval",
+     "text": "good"
+    }
+   ]
+  },
+  "bill-cancel": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-15T18:35:35.234Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxp1kvk2a0pkq",
+     "by": "walt",
+     "at": "2026-12-15T18:35:35.234Z",
+     "kind": "change-request",
+     "text": "Was: Everything you both answered is saved.  ToBe: Everything you both did is saved."
+    }
+   ]
+  },
+  "bill-cancelled": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T18:36:03.524Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxp1lhdwmor1z",
+     "by": "walt",
+     "at": "2026-12-15T18:36:03.524Z",
+     "kind": "approval",
+     "text": "good"
+    }
+   ]
+  },
+  "bill-winback": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T05:49:54.422Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxp1nvmhsaj9v",
+     "by": "walt",
+     "at": "2026-12-15T18:37:55.289Z",
+     "kind": "change-request",
+     "text": "Was: Your answers, results and chat with Elena are saved. Restart to reopen Stage 6 for both of you; you’re charged $9.99 today. ToBe: Your Aspects, Opinions, and chat with Elena are saved. Restart to reopen Stage 6 for both of you; you’re charged your plan fee of ____ today."
+    },
+    {
+     "id": "mxppo22eh5oh4",
+     "by": "walt",
+     "at": "2026-12-16T05:49:54.422Z",
+     "kind": "change-request",
+     "text": "(v02-4) This replaces the price and plan items in my earlier notes on this screen.  Version 2.3 keeps one plan at $9.99.  Plan and price changes are version 2.4."
+    }
+   ]
+  },
+  "bill-reactivated": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T18:38:21.024Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxp1ofhc2h5l5",
+     "by": "walt",
+     "at": "2026-12-15T18:38:21.024Z",
+     "kind": "approval",
+     "text": "good"
+    }
+   ]
+  },
+  "pay-c": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T18:38:36.240Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxp1or80v7ohn",
+     "by": "walt",
+     "at": "2026-12-15T18:38:36.240Z",
+     "kind": "approval",
+     "text": "good"
+    }
+   ]
+  },
+  "bill-c-guard": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-15T18:38:53.695Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxp1p4ov5b6n8",
+     "by": "walt",
+     "at": "2026-12-15T18:38:53.695Z",
+     "kind": "approval",
+     "text": "good"
+    }
+   ]
+  },
+  "set-account": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T02:37:03.609Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpis1yxnjajv",
+     "by": "walt",
+     "at": "2026-12-16T02:37:03.609Z",
+     "kind": "change-request",
+     "text": "Need eyeballs on both password fields to allow user to see it."
+    }
+   ]
+  },
+  "set2-profile": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T02:45:58.113Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpj3ie9e7kw4",
+     "by": "walt",
+     "at": "2026-12-16T02:45:58.113Z",
+     "kind": "change-request",
+     "text": "Question - would this statement list all the names of all the other parties they have relationship with?  \"How you appear to Elena and anyone else you align with.\"   If dynamic and lists them, great, if not, got to drop name."
+    }
+   ]
+  },
+  "set2-security": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T02:39:48.886Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpivlhyr7m83",
+     "by": "walt",
+     "at": "2026-12-16T02:39:48.886Z",
+     "kind": "change-request",
+     "text": "Need eyeballs on both password fields to allow user to see it."
+    }
+   ]
+  },
+  "set2-notifications": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T02:43:44.080Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpiy7v1rpfuo",
+     "by": "walt",
+     "at": "2026-12-16T02:41:51.181Z",
+     "kind": "change-request",
+     "text": "Was: When They Answer.  ToBe: When They Give Opinions."
+    },
+    {
+     "id": "mxpiyst1o32l4",
+     "by": "walt",
+     "at": "2026-12-16T02:42:18.325Z",
+     "kind": "change-request",
+     "text": "Was: Someone proposes new wording for an Aspect.  ToBe: Someone proposes new wording for an Aspect or Value."
+    },
+    {
+     "id": "mxpizkv0eu352",
+     "by": "walt",
+     "at": "2026-12-16T02:42:54.684Z",
+     "kind": "change-request",
+     "text": "Was: Reminders to Answer.  ToBe: Reminders to Give Opinions."
+    },
+    {
+     "id": "mxpj0mz4xi8v0",
+     "by": "walt",
+     "at": "2026-12-16T02:43:44.080Z",
+     "kind": "change-request",
+     "text": "Was: Gentle nudges until you answer. ToBe: Gentle nudges until you give Opinions."
+    }
+   ]
+  },
+  "set2-privacy": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T02:49:40.107Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpj5hksk2o63",
+     "by": "walt",
+     "at": "2026-12-16T02:47:30.364Z",
+     "kind": "change-request",
+     "text": "Question - would this statement list all the names of all the other parties they have relationship with?  \"Elena won’t see your last-seen time.\"   If dynamic and lists them, great, if not, got to drop name."
+    },
+    {
+     "id": "mxpj7m0ii36bl",
+     "by": "walt",
+     "at": "2026-12-16T02:49:09.426Z",
+     "kind": "change-request",
+     "text": "Remove - I do not want them to be able to opt out of us using their activity, Aspects, Values, or Opinions for any research we want."
+    },
+    {
+     "id": "mxpj89or7pbyk",
+     "by": "walt",
+     "at": "2026-12-16T02:49:40.107Z",
+     "kind": "change-request",
+     "text": "Footer - same as other. ditch \"Answers\" for Opinions."
+    }
+   ]
+  },
+  "set2-data": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T03:48:47.319Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxplb7bmjgtx4",
+     "by": "walt",
+     "at": "2026-12-16T03:47:56.242Z",
+     "kind": "change-request",
+     "text": "Was: your answers, results, ..\"  ToBe: your Aspects, Values, Opinions, ..."
+    },
+    {
+     "id": "mxplcaqffxczd",
+     "by": "walt",
+     "at": "2026-12-16T03:48:47.319Z",
+     "kind": "change-request",
+     "text": "Was: Answers and Results  ToBe:  Opinions and Their Gaps."
+    }
+   ]
+  },
+  "set2-export-ready": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T03:50:02.830Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpldwzyedaa3",
+     "by": "walt",
+     "at": "2026-12-16T03:50:02.830Z",
+     "kind": "change-request",
+     "text": "Was: A ZIP with your answers, chat and account details. ToBe: A ZIP with your Opinions, chat and account details."
+    }
+   ]
+  },
+  "set2-delete": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T03:51:01.943Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxplf6lzf1ks0",
+     "by": "walt",
+     "at": "2026-12-16T03:51:01.943Z",
+     "kind": "change-request",
+     "text": "Was: Answers you both finished.  ToBe: Opinions you both gave"
+    }
+   ]
+  },
+  "set2-prefs": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T04:09:52.999Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpm3fc7w8swv",
+     "by": "walt",
+     "at": "2026-12-16T04:09:52.999Z",
+     "kind": "change-request",
+     "text": "Remove: See them as tokens in Studio · Tokens."
+    }
+   ]
+  },
+  "acct-deletion-scheduled": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-16T04:10:15.493Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpm3wp1dkxsx",
+     "by": "walt",
+     "at": "2026-12-16T04:10:15.493Z",
+     "kind": "approval",
+     "text": "great"
+    }
+   ]
+  },
+  "set2-profile-c": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-16T04:10:41.067Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpm4gff2p8v5",
+     "by": "walt",
+     "at": "2026-12-16T04:10:41.067Z",
+     "kind": "approval",
+     "text": "great"
+    }
+   ]
+  },
+  "set2-security-c": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-16T04:11:16.040Z"
+    }
+   },
+   "comments": []
+  },
+  "set2-notifications-c": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T04:11:52.768Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpm5zr4kxjq2",
+     "by": "walt",
+     "at": "2026-12-16T04:11:52.768Z",
+     "kind": "change-request",
+     "text": "same changes as initiator page"
+    }
+   ]
+  },
+  "set2-privacy-c": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T04:12:28.797Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpm6rjxpredz",
+     "by": "walt",
+     "at": "2026-12-16T04:12:28.797Z",
+     "kind": "change-request",
+     "text": "same changes as initiator page"
+    }
+   ]
+  },
+  "set2-data-c": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T04:12:44.959Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpm740v08rwt",
+     "by": "walt",
+     "at": "2026-12-16T04:12:44.959Z",
+     "kind": "change-request",
+     "text": "same changes as initiator page"
+    }
+   ]
+  },
+  "set2-export-ready-c": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T04:13:04.191Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpm7iv3g3wkj",
+     "by": "walt",
+     "at": "2026-12-16T04:13:04.191Z",
+     "kind": "change-request",
+     "text": "same changes as initiator page"
+    }
+   ]
+  },
+  "set2-delete-c": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T04:13:19.608Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpm7urcg9rcs",
+     "by": "walt",
+     "at": "2026-12-16T04:13:19.608Z",
+     "kind": "change-request",
+     "text": "same changes as initiator page"
+    }
+   ]
+  },
+  "set2-prefs-c": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-16T04:13:49.339Z"
+    }
+   },
+   "comments": []
+  },
+  "acct-deletion-scheduled-c": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-16T04:14:00.816Z"
+    }
+   },
+   "comments": []
+  },
+  "acct-deleted": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-16T04:14:12.034Z"
+    }
+   },
+   "comments": []
+  },
+  "prv-center": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T04:25:22.626Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpml9z1itvmj",
+     "by": "walt",
+     "at": "2026-12-16T04:23:45.853Z",
+     "kind": "change-request",
+     "text": "Ten (10) references to Answers.  ToBe: Opinions."
+    },
+    {
+     "id": "mxpmncn614a3a",
+     "by": "walt",
+     "at": "2026-12-16T04:25:22.626Z",
+     "kind": "change-request",
+     "text": "Section Titled \"In xxxxxxxxx\" which xxxxx is a Relationship title makes no sense to reference one relationship when these settings apply to all."
+    }
+   ]
+  },
+  "prv-center-c": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T04:25:43.117Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpmnsgdbyff2",
+     "by": "walt",
+     "at": "2026-12-16T04:25:43.117Z",
+     "kind": "change-request",
+     "text": "same changes as Initiator page"
+    }
+   ]
+  },
+  "prv-sealed": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T04:32:31.457Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpmq4x7emgn2",
+     "by": "walt",
+     "at": "2026-12-16T04:27:32.587Z",
+     "kind": "change-request",
+     "text": "Seven (7) references to Answers.  ToBe: Opinions."
+    },
+    {
+     "id": "mxpmwjj5iuel1",
+     "by": "walt",
+     "at": "2026-12-16T04:32:31.457Z",
+     "kind": "change-request",
+     "text": "Was: Can I change an answer after I submit?\nNot for this round. Start a new round later to answer again; earlier rounds stay as they were.   ToBe: Can I change an Opinion after I submit?\nNot for the Opening Opinions. After first Alignment View and Talking Points, you can change your Opinion at any time."
+    }
+   ]
+  },
+  "prv-sealed-c": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T04:32:58.007Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpmx40ni2efk",
+     "by": "walt",
+     "at": "2026-12-16T04:32:58.007Z",
+     "kind": "change-request",
+     "text": "same as initiator page"
+    }
+   ]
+  },
+  "sup-help": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T04:34:27.707Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpmz18b164un",
+     "by": "walt",
+     "at": "2026-12-16T04:34:27.707Z",
+     "kind": "change-request",
+     "text": "4 References to Answers.  ToBe: Opinions."
+    }
+   ]
+  },
+  "sup-help-c": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T04:35:26.177Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpn0ach32bcz",
+     "by": "walt",
+     "at": "2026-12-16T04:35:26.177Z",
+     "kind": "change-request",
+     "text": "same as initiator page"
+    }
+   ]
+  },
+  "sup-article": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T04:36:27.287Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpn1lhze3pq0",
+     "by": "walt",
+     "at": "2026-12-16T04:36:27.287Z",
+     "kind": "change-request",
+     "text": "Seven (7) references to Answers.  ToBe: Opinions."
+    }
+   ]
+  },
+  "sup-article-c": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T04:36:51.444Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpn2450ourqs",
+     "by": "walt",
+     "at": "2026-12-16T04:36:51.444Z",
+     "kind": "change-request",
+     "text": "Seven (7) references to Answers. ToBe: Opinions."
+    }
+   ]
+  },
+  "sup-contact": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T04:37:16.840Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpn2nqgednnq",
+     "by": "walt",
+     "at": "2026-12-16T04:37:16.840Z",
+     "kind": "change-request",
+     "text": "One (1) reference to Answers. ToBe: Opinions."
+    }
+   ]
+  },
+  "sup-contact-c": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T04:37:24.640Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpn2tr4l1h3q",
+     "by": "walt",
+     "at": "2026-12-16T04:37:24.640Z",
+     "kind": "change-request",
+     "text": "One (1) reference to Answers. ToBe: Opinions."
+    }
+   ]
+  },
+  "sup-sent": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-16T04:37:37.662Z"
+    }
+   },
+   "comments": []
+  },
+  "sup-sent-c": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-16T04:37:40.457Z"
+    }
+   },
+   "comments": []
+  },
+  "err-404": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-16T04:37:49.210Z"
+    }
+   },
+   "comments": []
+  },
+  "err-500": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-16T04:37:55.134Z"
+    }
+   },
+   "comments": []
+  },
+  "err-offline": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-16T04:37:58.278Z"
+    }
+   },
+   "comments": []
+  },
+  "em-verify-email": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-16T04:38:22.908Z"
+    }
+   },
+   "comments": []
+  },
+  "em-welcome": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T04:39:22.240Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpn5chssta5v",
+     "by": "walt",
+     "at": "2026-12-16T04:39:22.240Z",
+     "kind": "change-request",
+     "text": "2 reference to Answers. ToBe: Opinions."
+    }
+   ]
+  },
+  "em-magic-link": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-16T04:39:33.518Z"
+    }
+   },
+   "comments": []
+  },
+  "em-password-reset": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-16T04:39:41.994Z"
+    }
+   },
+   "comments": []
+  },
+  "em-password-changed": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-16T04:39:52.127Z"
+    }
+   },
+   "comments": []
+  },
+  "em-new-sign-in": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-16T04:40:05.240Z"
+    }
+   },
+   "comments": []
+  },
+  "em-invitation": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T04:40:53.056Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpn7akgn1gl9",
+     "by": "walt",
+     "at": "2026-12-16T04:40:53.056Z",
+     "kind": "change-request",
+     "text": "3 reference to Answers. ToBe: Opinions."
+    }
+   ]
+  },
+  "em-invitation-reminder": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T04:41:14.814Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpn7rcubz9hk",
+     "by": "walt",
+     "at": "2026-12-16T04:41:14.814Z",
+     "kind": "change-request",
+     "text": "1 reference to Answers. ToBe: Opinions."
+    }
+   ]
+  },
+  "em-invite-expired": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-16T04:41:29.049Z"
+    }
+   },
+   "comments": []
+  },
+  "em-counterparty-joined": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T04:41:45.278Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpn8ev2ic29z",
+     "by": "walt",
+     "at": "2026-12-16T04:41:45.278Z",
+     "kind": "change-request",
+     "text": "2 reference to Answers. ToBe: Opinions."
+    }
+   ]
+  },
+  "em-results-ready": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T04:42:43.285Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpn8yhjafdmx",
+     "by": "walt",
+     "at": "2026-12-16T04:42:10.711Z",
+     "kind": "change-request",
+     "text": "2 reference to Answers. ToBe: Opinions."
+    },
+    {
+     "id": "mxpn9nmd23c20",
+     "by": "walt",
+     "at": "2026-12-16T04:42:43.285Z",
+     "kind": "change-request",
+     "text": "Was: Round 1  ToBe: Opining Opinions."
+    }
+   ]
+  },
+  "em-change-proposed": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T04:43:40.854Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpnaw1iyecnl",
+     "by": "walt",
+     "at": "2026-12-16T04:43:40.854Z",
+     "kind": "change-request",
+     "text": "1 reference to Answers. ToBe: Opinions."
+    }
+   ]
+  },
+  "em-paused-initiator": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T04:44:44.919Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpnc9h3b198e",
+     "by": "walt",
+     "at": "2026-12-16T04:44:44.919Z",
+     "kind": "change-request",
+     "text": "Was: Everything you both answered is saved.  ToBe: Everything you both gave Opinions for is saved."
+    }
+   ]
+  },
+  "em-paused-counterparty": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T04:45:29.274Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpnd7p6l7bw4",
+     "by": "walt",
+     "at": "2026-12-16T04:45:29.274Z",
+     "kind": "change-request",
+     "text": "2 reference to Answers. ToBe: Opinions."
+    }
+   ]
+  },
+  "em-resumed-counterparty": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T04:45:40.193Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpndg4hq6i8c",
+     "by": "walt",
+     "at": "2026-12-16T04:45:40.193Z",
+     "kind": "change-request",
+     "text": "1 reference to Answers. ToBe: Opinions."
+    }
+   ]
+  },
+  "em-trial-ending": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T05:50:14.673Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpneolcuduet",
+     "by": "walt",
+     "at": "2026-12-16T04:46:37.824Z",
+     "kind": "change-request",
+     "text": "Was: $9.99 a month  ToBe: Dynamic according to their plan."
+    },
+    {
+     "id": "mxpng7kqyacfj",
+     "by": "walt",
+     "at": "2026-12-16T04:47:49.082Z",
+     "kind": "change-request",
+     "text": "Was: Everything you both answered is saved. ToBe: Everything you both gave Opinions for is saved."
+    },
+    {
+     "id": "mxppohoxotees",
+     "by": "walt",
+     "at": "2026-12-16T05:50:14.673Z",
+     "kind": "change-request",
+     "text": "(v02-4) This replaces the price and plan items in my earlier notes on this screen.  Version 2.3 keeps one plan at $9.99.  Plan and price changes are version 2.4."
+    }
+   ]
+  },
+  "em-extra-week-started": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-16T04:47:56.838Z"
+    }
+   },
+   "comments": []
+  },
+  "em-extra-week-ending": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T04:48:11.971Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpngp8jhzq3m",
+     "by": "walt",
+     "at": "2026-12-16T04:48:11.971Z",
+     "kind": "change-request",
+     "text": "Was: Everything you both answered is saved. ToBe: Everything you both gave Opinions for is saved."
+    }
+   ]
+  },
+  "em-receipt": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-16T04:48:21.565Z"
+    }
+   },
+   "comments": []
+  },
+  "em-renewal-upcoming": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T05:50:34.655Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpnhh5e9ddgw",
+     "by": "walt",
+     "at": "2026-12-16T04:48:48.146Z",
+     "kind": "change-request",
+     "text": "Assume it is dynamic to the plan they chose."
+    },
+    {
+     "id": "mxppox3zvus20",
+     "by": "walt",
+     "at": "2026-12-16T05:50:34.655Z",
+     "kind": "change-request",
+     "text": "(v02-4) This replaces the price and plan items in my earlier notes on this screen.  Version 2.3 keeps one plan at $9.99.  Plan and price changes are version 2.4."
+    }
+   ]
+  },
+  "em-payment-failed": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T04:49:21.903Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpni7733fya4",
+     "by": "walt",
+     "at": "2026-12-16T04:49:21.903Z",
+     "kind": "change-request",
+     "text": "Was: Everything you both answered is saved. ToBe: Everything you both gave Opinions for is saved."
+    }
+   ]
+  },
+  "em-payment-final": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-16T04:49:30.096Z"
+    }
+   },
+   "comments": []
+  },
+  "em-cancelled": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T04:49:37.736Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpnijews341y",
+     "by": "walt",
+     "at": "2026-12-16T04:49:37.736Z",
+     "kind": "change-request",
+     "text": "Was: Everything you both answered is saved. ToBe: Everything you both gave Opinions for is saved."
+    }
+   ]
+  },
+  "em-win-back": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T04:50:18.932Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpnjf78fvyfo",
+     "by": "walt",
+     "at": "2026-12-16T04:50:18.932Z",
+     "kind": "change-request",
+     "text": "1 reference to Answers. ToBe: Opinions."
+    }
+   ]
+  },
+  "em-reactivated": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-16T04:50:28.906Z"
+    }
+   },
+   "comments": []
+  },
+  "em-export-ready": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-16T04:50:46.420Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpnk0es29acj",
+     "by": "walt",
+     "at": "2026-12-16T04:50:46.420Z",
+     "kind": "approval",
+     "text": "1 reference to Answers. ToBe: Opinions."
+    }
+   ]
+  },
+  "em-deletion-scheduled": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-16T04:51:09.393Z"
+    }
+   },
+   "comments": []
+  },
+  "em-deletion-reminder": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-16T04:51:15.572Z"
+    }
+   },
+   "comments": []
+  },
+  "em-account-deleted": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-16T04:51:29.181Z"
+    }
+   },
+   "comments": []
+  },
+  "em-relationship-closed-counterparty": {
+   "decisions": {
+    "walt": {
+     "status": "changes",
+     "at": "2026-12-16T04:51:45.775Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxpnla7jk76ek",
+     "by": "walt",
+     "at": "2026-12-16T04:51:45.775Z",
+     "kind": "change-request",
+     "text": "1 reference to Answers. ToBe: Opinions."
+    }
+   ]
+  },
+  "st-settings-system": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-16T05:55:32.882Z"
+    }
+   },
+   "comments": [
+    {
+     "id": "mxppvb82pki3q",
+     "by": "walt",
+     "at": "2026-12-16T05:55:32.882Z",
+     "kind": "approval",
+     "text": "Approved for 2.3. Plan and price values change in 2.4"
+    }
+   ]
+  },
+  "st-settings-account": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-16T05:56:15.213Z"
+    }
+   },
+   "comments": []
+  },
+  "st-settings-user": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-16T05:56:48.594Z"
+    }
+   },
+   "comments": []
+  },
+  "st-settings-relationship": {
+   "decisions": {
+    "walt": {
+     "status": "approved",
+     "at": "2026-12-16T05:57:22.054Z"
+    }
+   },
+   "comments": []
+  }
+ }
+}
