@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "recordedAt": "2026-11-30T13:41:25.843Z",
+  "recordedAt": "2026-12-21T07:55:44.660Z",
   "recorder": "pnpm health:record",
   "dbVerify": {
     "command": "pnpm db:verify",
@@ -13,8 +13,8 @@
   },
   "gate": {
     "lane": "code",
-    "seconds": 139.2,
-    "measuredAt": "2026-11-30T13:37:12.460Z",
+    "seconds": 178.3,
+    "measuredAt": "2026-12-21T07:52:46.358Z",
     "command": "env -i HOME… PATH… CI=1 HEALTH_RECORD_REFRESH=1 GATE_LANE=full bash scripts/verify.sh",
     "yield": {
       "window": "2026-11-25",
@@ -30,17 +30,17 @@
   "production": {
     "state": "answering",
     "version": "2.1.0",
-    "commit": "f6f4a26a9c5fb9e4a0d69daf3ab8b97862fb2b37",
+    "commit": "44bc0784ee1155d48c29a86bc5013d41238d57ec",
     "status": 200,
-    "measuredAt": "2026-11-30T13:37:12.460Z",
+    "measuredAt": "2026-12-21T07:52:46.357Z",
     "source": "GET https://alignsynch.com/api/version",
     "behindMain": 0
   },
   "tree": {
     "packageVersion": "2.1.0",
     "latestTag": "v2.1.0",
-    "headSha": "f6f4a26a9c5fb9e4a0d69daf3ab8b97862fb2b37",
-    "mainSha": "f6f4a26a9c5fb9e4a0d69daf3ab8b97862fb2b37",
-    "measuredAt": "2026-11-30T13:37:11.885Z"
+    "headSha": "8563010d44ab4cfef21e1722cc70b7819a32dde8",
+    "mainSha": "44bc0784ee1155d48c29a86bc5013d41238d57ec",
+    "measuredAt": "2026-12-21T07:52:43.977Z"
   }
 }
