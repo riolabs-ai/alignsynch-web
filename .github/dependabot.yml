@@ -42,6 +42,16 @@ updates:
         update-types:
           - version-update:semver-minor
           - version-update:semver-patch
+      # TypeScript 7 is the native compiler and its `typescript` package no longer exposes the
+      # JS compiler API (`createSourceFile`, `forEachChild`, the type guards) that
+      # `scripts/brand-word.ts` walks with — #1457's typecheck fails on exactly that. It is a
+      # compiler migration, not a bump, so the major stays off the weekly queue until a card
+      # does the migration. `update-types` stays on this entry on purpose: it is the key that
+      # keeps security updates flowing (see the header note); a bare `dependency-name` ignore
+      # would silence them.
+      - dependency-name: "typescript"
+        update-types:
+          - version-update:semver-major
 
   - package-ecosystem: github-actions
     directory: "/"
