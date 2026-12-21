@@ -152,7 +152,7 @@
     "date-fns": "^4.1.0",
     "driver.js": "1.10.2",
     "embla-carousel-react": "8.6.0",
-    "framer-motion": "^12.9.4",
+    "framer-motion": "^15.0.3",
     "input-otp": "1.4.2",
     "lucide-react": "^1.89.0",
     "next": "16.4.5",
